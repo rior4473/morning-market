@@ -55,22 +55,11 @@
     "priority": 3
   },
   {
-    "title": "ECB officials signal further rate hikes as inflation remains elevated",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-11-28T03:09:58.105747+00:00",
-    "published_ts": 1795835398.105747,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/ecb-officials-signal-further-rate-hikes-as-inflation-remains-elevated-5054086",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-11-27T15:29:05+00:00",
-    "published_ts": 1795793345.0,
+    "published": "2026-11-27T15:29:06+00:00",
+    "published_ts": 1795793346.0,
     "summary": "A growing part of a brand\u2019s Black Friday and Cyber Monday marketing strategy rests on paying top dollar for social media influencers to post videos.",
     "link": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
     "category": "Markets",
@@ -198,6 +187,50 @@
     "priority": 2
   },
   {
+    "title": "Argentina\u2019s bid to stop UK oil activity near Falklands rejected by international court",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-11-28T19:01:47.033556+00:00",
+    "published_ts": 1795892507.033556,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-11-28T15:30:00+00:00",
+    "published_ts": 1795879800.0,
+    "summary": "\u201cMy wife stopped working outside the home in 1970.\u201d",
+    "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-11-28T14:34:57+00:00",
+    "published_ts": 1795876497.0,
+    "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
+    "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-11-28T14:34:51+00:00",
+    "published_ts": 1795876491.0,
+    "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
     "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -220,17 +253,6 @@
     "priority": 1
   },
   {
-    "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-11-27T17:04:00+00:00",
-    "published_ts": 1795799040.0,
-    "summary": "Luxury Advent calendars in particular \u2014 which can run hundreds of dollars \u2014 have seen a spike in sales. Here\u2019s why.",
-    "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
     "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -239,17 +261,6 @@
     "summary": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
     "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-11-27T15:45:00+00:00",
-    "published_ts": 1795794300.0,
-    "summary": "\u201cMy wife stopped working outside the home in 1970.\u201d",
-    "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-    "category": "Markets",
     "priority": 1
   },
   {
@@ -426,17 +437,6 @@
     "summary": "Federal Reserve announces College Fed Challenge winners",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
     "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "Eurozone Wage Growth Accelerates, But Remains Modest",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-11-20T15:28:00+00:00",
-    "published_ts": 1795188480.0,
-    "summary": "Negotiated wage growth accelerated to 2.57% in the third quarter from 2.45% in the previous quarter, according to the ECB.",
-    "link": "https://www.wsj.com/economy/global/eurozone-wage-growth-accelerates-but-remains-modest-729eb0ed?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 1
   }
 ]
