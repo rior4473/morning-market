@@ -55,6 +55,39 @@
     "priority": 3
   },
   {
+    "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-11-29T14:00:00+00:00",
+    "published_ts": 1795960800.0,
+    "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+    "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-11-29T12:26:00+00:00",
+    "published_ts": 1795955160.0,
+    "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+    "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+    "category": "Commodities",
+    "priority": 2
+  },
+  {
+    "title": "Gold, Bonds, Toothpaste\u2014Everything Is an AI Trade Now",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-11-29T10:30:00+00:00",
+    "published_ts": 1795948200.0,
+    "summary": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do.",
+    "link": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
     "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
@@ -74,17 +107,6 @@
     "summary": "Canada\u2019s nonfarm payrolls edged upward in September after two consecutive months of decline. The job-vacancy rate also rose for the first time since December.",
     "link": "https://www.wsj.com/economy/canada-nonfarm-payrolls-climb-in-september-after-two-months-of-declines-84a1a7b5?mod=rss_socialeconomyfeed",
     "category": "Geopolitics",
-    "priority": 2
-  },
-  {
-    "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-11-26T13:25:00+00:00",
-    "published_ts": 1795699500.0,
-    "summary": "Many officials at the at the central bank viewed another rise in the key interest rate as necessary unless there was a significant cooling of the outlook for inflation, according to an account of their deliberations in October released Thursday.",
-    "link": "https://www.wsj.com/economy/central-banking/ecb-saw-need-for-another-rate-hike-unless-inflation-outlook-improved-significantly-c9a68f2b?mod=rss_socialeconomyfeed",
-    "category": "Fed",
     "priority": 2
   },
   {
@@ -187,25 +209,80 @@
     "priority": 2
   },
   {
-    "title": "Argentina\u2019s bid to stop UK oil activity near Falklands rejected by international court",
+    "title": "What\u2019s the GDP impact of the UK-EU reset deal?",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-11-28T19:01:47.033556+00:00",
-    "published_ts": 1795892507.033556,
+    "published": "2026-11-29T19:28:27.578018+00:00",
+    "published_ts": 1795980507.578018,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-    "category": "Commodities",
+    "link": "https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Which strategies performed best and worst in Q3 2026?",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-11-29T19:28:27.577931+00:00",
+    "published_ts": 1795980507.577931,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+    "category": "Economy",
     "priority": 1
   },
   {
     "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
     "source": "MarketWatch",
     "feed": "MarketWatch \u2014 Top",
-    "published": "2026-11-28T15:30:00+00:00",
-    "published_ts": 1795879800.0,
+    "published": "2026-11-29T19:15:00+00:00",
+    "published_ts": 1795979700.0,
     "summary": "\u201cMy wife stopped working outside the home in 1970.\u201d",
     "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
     "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-11-29T17:07:00+00:00",
+    "published_ts": 1795972020.0,
+    "summary": "World Liberty\u2019s USD1 stablecoin also briefly traded as low as 94 cents, below its peg to the dollar, before recovering.",
+    "link": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
+    "category": "Crypto",
+    "priority": 1
+  },
+  {
+    "title": "My friends play \u2018credit-card roulette\u2019 to see who pays for dinner \u2014 but one \u2018winner\u2019 still Venmoed me afterward. Should I say something?",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-11-29T13:34:00+00:00",
+    "published_ts": 1795959240.0,
+    "summary": "\u2018I was stunned! I\u2019ve lost my fair share, and won my fair share, and truly believe it all evens out over time.\u2019",
+    "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-11-29T13:00:01+00:00",
+    "published_ts": 1795957201.0,
+    "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+    "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "How to spot online shopping scams like \u2018bogus boutiques\u2019 and AI-generated product images",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-11-29T12:36:00+00:00",
+    "published_ts": 1795955760.0,
+    "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
+    "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+    "category": "Economy",
     "priority": 1
   },
   {
@@ -217,17 +294,6 @@
     "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
     "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
     "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-11-28T14:34:51+00:00",
-    "published_ts": 1795876491.0,
-    "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-    "category": "Commodities",
     "priority": 1
   },
   {
@@ -250,28 +316,6 @@
     "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
     "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
     "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-11-27T15:52:00+00:00",
-    "published_ts": 1795794720.0,
-    "summary": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-    "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-11-27T15:30:00+00:00",
-    "published_ts": 1795793400.0,
-    "summary": "Fast closings and minimal paperwork make Scandinavian financing an unexpectedly attractive alternative to the U.S.",
-    "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-    "category": "Fixed Income",
     "priority": 1
   },
   {
@@ -299,7 +343,7 @@
   {
     "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-11-27T13:21:56+00:00",
     "published_ts": 1795785716.0,
     "summary": "The November sell-off has so far pushed the S&amp;P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
@@ -332,7 +376,7 @@
   {
     "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Economy",
     "published": "2026-11-25T21:56:43+00:00",
     "published_ts": 1795643803.0,
     "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
@@ -393,50 +437,6 @@
     "summary": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity.",
     "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Peterson: Here\u2019s what Bessent\u2019s about-face on Jensen Huang reveals about Trump and China",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-11-23T21:00:59+00:00",
-    "published_ts": 1795467659.0,
-    "summary": "Treasury Secretary Scott Bessent was becoming the face of an emerging harder line on Nvidia\u2014 until he reversed course",
-    "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-    "category": "Fixed Income",
-    "priority": 1
-  },
-  {
-    "title": "\u2018This establishes a bottom\u2019: Jensen Huang\u2019s return seen as likely to stop market sell-off, for now",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-11-23T18:00:47+00:00",
-    "published_ts": 1795456847.0,
-    "summary": "Wall Street strategists say Jensen Huang\u2019s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
-    "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "James Bond\u2019s Bare Wrist Sets Off Watch Industry War",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-11-22T10:30:00+00:00",
-    "published_ts": 1795343400.0,
-    "summary": "007 has worn an Omega watch for three decades, but the brand was missing from the big reveal.",
-    "link": "https://www.wsj.com/business/retail/james-bonds-bare-wrist-sets-off-watch-industry-war-b6b179a9?mod=rss_markets_main",
-    "category": "Fixed Income",
-    "priority": 1
-  },
-  {
-    "title": "Federal Reserve announces College Fed Challenge winners",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-11-20T21:15:00+00:00",
-    "published_ts": 1795209300.0,
-    "summary": "Federal Reserve announces College Fed Challenge winners",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-    "category": "Fed",
     "priority": 1
   }
 ]
