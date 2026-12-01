@@ -1,5 +1,27 @@
 [
   {
+    "title": "Treasury yields inch higher as investors await jobs data",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-01T08:56:44+00:00",
+    "published_ts": 1796115404.0,
+    "summary": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
+    "link": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+    "category": "Fixed Income",
+    "priority": 3
+  },
+  {
+    "title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-01T08:46:18+00:00",
+    "published_ts": 1796114778.0,
+    "summary": "Treasury yields rise ahead of this month's Fed meeting",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -53,17 +75,6 @@
     "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
     "category": "Economy",
     "priority": 3
-  },
-  {
-    "title": "German Inflation Falls Again, But Price Pressures Loom",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-11-30T13:35:00+00:00",
-    "published_ts": 1796045700.0,
-    "summary": "The inflation rate edged down in November following a steep decline in October, though price pressures are expected to pick up in the months ahead as the war in Iran keeps energy costs elevated.",
-    "link": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
-    "category": "Geopolitics",
-    "priority": 2
   },
   {
     "title": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
@@ -179,22 +190,33 @@
     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-11-30T22:02:52+00:00",
-    "published_ts": 1796076172.0,
+    "published": "2026-12-01T09:32:00+00:00",
+    "published_ts": 1796117520.0,
     "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
     "category": "Commodities",
     "priority": 1
   },
   {
-    "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+    "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-11-30T22:00:35+00:00",
-    "published_ts": 1796076035.0,
-    "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-    "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-    "category": "Geopolitics",
+    "published": "2026-12-01T08:33:20+00:00",
+    "published_ts": 1796114000.0,
+    "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+    "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-01T00:11:00+00:00",
+    "published_ts": 1796083860.0,
+    "summary": "Canada\u2019s resource policy is focused on securing increased sales of oil and gas to Asia, with China as a key buyer, and transforming the forest sector to reduce its dependence on lumber sales to the U.S., the country\u2019s energy minister said",
+    "link": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed",
+    "category": "Commodities",
     "priority": 1
   },
   {
@@ -206,17 +228,6 @@
     "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
     "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
     "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-11-30T20:13:09+00:00",
-    "published_ts": 1796069589.0,
-    "summary": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
-    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-    "category": "Commodities",
     "priority": 1
   },
   {
@@ -239,39 +250,6 @@
     "summary": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.",
     "link": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
     "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-11-30T17:37:30+00:00",
-    "published_ts": 1796060250.0,
-    "summary": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
-    "link": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Bank of Japan\u2019s Governor Signals Possible December Rate Hike",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-11-30T05:57:00+00:00",
-    "published_ts": 1796018220.0,
-    "summary": "Bank of Japan Gov. Kazuo Ueda reiterated that the central bank stands ready to raise interest rates further, as financial conditions remain accommodative.",
-    "link": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-11-30T02:00:00+00:00",
-    "published_ts": 1796004000.0,
-    "summary": "Workers are holding on to jobs for longer, and job openings are hard to come by.",
-    "link": "https://www.wsj.com/economy/jobs/why-a-stable-job-market-feels-so-frustrating-ea2d5b23?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 1
   },
   {
@@ -429,14 +407,36 @@
     "priority": 1
   },
   {
-    "title": "Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-11-20T01:49:03+00:00",
-    "published_ts": 1795139343.0,
-    "summary": "The core inflation figure \u2014 which strips out prices of food \u2014 was lower than the 2.3% expected by Reuters-polled economists.",
-    "link": "https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html",
-    "category": "Economy",
+    "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-11-19T16:00:00+00:00",
+    "published_ts": 1795104000.0,
+    "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-11-18T19:00:00+00:00",
+    "published_ts": 1795028400.0,
+    "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Cost Pressures Already in Pipeline to Fuel Higher Inflation",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-11-18T10:43:00+00:00",
+    "published_ts": 1794998580.0,
+    "summary": "Disruptions to supply chains caused by the Middle East conflict seem set to keep inflation high well into next year even if there is a lasting agreement to end the war between the U.S. and Iran.",
+    "link": "https://www.wsj.com/economy/global/cost-pressures-already-in-pipeline-to-fuel-higher-inflation-d2062d65?mod=rss_socialeconomyfeed",
+    "category": "Geopolitics",
     "priority": 1
   }
 ]
