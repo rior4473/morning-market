@@ -1,16 +1,5 @@
 [
   {
-    "title": "Stocks try to shrug off November\u2019s AI scare \u2014 but bonds are still stressed out",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-03T13:04:00+00:00",
-    "published_ts": 1796303040.0,
-    "summary": "\u201cCredit needs to stay calm,\u201d says one strategist. \u201cOtherwise, the Fed becomes the Grinch as it relates to markets.\u201d",
-    "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
-    "category": "Fed",
-    "priority": 4
-  },
-  {
     "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -20,17 +9,6 @@
     "link": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b?mod=rss_socialeconomyfeed",
     "category": "Fixed Income",
     "priority": 4
-  },
-  {
-    "title": "Swiss Inflation Inches Lower Ahead of SNB Meeting",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-02T09:50:00+00:00",
-    "published_ts": 1796205000.0,
-    "summary": "Swiss inflation edged down in November as global oil prices retreated, ahead of a Swiss National Bank meeting next week keep interest rates on hold.",
-    "link": "https://www.wsj.com/economy/central-banking/swiss-inflation-inches-lower-ahead-of-snb-meeting-8f9c32c1?mod=rss_socialeconomyfeed",
-    "category": "Commodities",
-    "priority": 3
   },
   {
     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
@@ -66,14 +44,25 @@
     "priority": 3
   },
   {
-    "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-03T11:16:00+00:00",
-    "published_ts": 1796296560.0,
-    "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+    "title": "Dollar General earnings analysis: questions answered and next catalysts",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-03T20:54:50.200652+00:00",
+    "published_ts": 1796331290.200652,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/dollar-general-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065337",
     "category": "Equities",
+    "priority": 2
+  },
+  {
+    "title": "Treasury\u2019s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-03T16:43:00+00:00",
+    "published_ts": 1796316180.0,
+    "summary": "The meeting could support market\u2019s expectations of a joint intervention in currency markets to support the yen, which is trading at a weak level of 160.6 a dollar.",
+    "link": "https://www.wsj.com/economy/central-banking/treasurys-bessent-japan-finance-minister-katayama-discuss-yen-outlook-b9ab6d36?mod=rss_socialeconomyfeed",
+    "category": "Fixed Income",
     "priority": 2
   },
   {
@@ -220,25 +209,157 @@
     "priority": 2
   },
   {
-    "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+    "title": "American Eagle earnings analysis: questions answered and next catalysts",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-03T13:37:41.823288+00:00",
-    "published_ts": 1796305061.823288,
+    "published": "2026-12-03T20:54:50.200704+00:00",
+    "published_ts": 1796331290.200704,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440",
+    "link": "https://www.investing.com/news/stock-market-news/american-eagle-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065334",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "C3.ai earnings analysis: questions answered and next catalysts",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-03T20:54:50.200687+00:00",
+    "published_ts": 1796331290.200687,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/c3ai-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065335",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Kroger earnings analysis: questions answered and next catalysts",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-03T20:54:50.200671+00:00",
+    "published_ts": 1796331290.200671,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/kroger-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065336",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-03T20:41:09+00:00",
+    "published_ts": 1796330469.0,
+    "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
+    "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "How Warren Buffett\u2019s stock-selection strategy can live forever",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-03T20:36:00+00:00",
+    "published_ts": 1796330160.0,
+    "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway\u2019s long-term return",
+    "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Finance",
+    "published": "2026-12-03T20:04:53+00:00",
+    "published_ts": 1796328293.0,
+    "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
     "category": "Commodities",
     "priority": 1
   },
   {
-    "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-03T13:01:00+00:00",
-    "published_ts": 1796302860.0,
-    "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
-    "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
-    "category": "Wealth Mgmt",
+    "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-03T19:53:31+00:00",
+    "published_ts": 1796327611.0,
+    "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+    "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-03T19:23:05+00:00",
+    "published_ts": 1796325785.0,
+    "summary": "The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.",
+    "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+    "category": "Crypto",
+    "priority": 1
+  },
+  {
+    "title": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-03T19:22:42+00:00",
+    "published_ts": 1796325762.0,
+    "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+    "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+    "category": "Crypto",
+    "priority": 1
+  },
+  {
+    "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-03T19:00:00+00:00",
+    "published_ts": 1796324400.0,
+    "summary": "Trillion-dollar companies and tech-stock tumult helped define markets so far in 2026. Let\u2019s see how well you\u2019ve kept up.",
+    "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+    "source": "NYT",
+    "feed": "NYT \u2014 Economy",
+    "published": "2026-12-03T18:58:48+00:00",
+    "published_ts": 1796324328.0,
+    "summary": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.",
+    "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-03T18:10:00+00:00",
+    "published_ts": 1796321400.0,
+    "summary": "Toronto-Dominion Bank is lifting its dividend payout for a second time this year as the Canadian lender chases greater efficiencies and cost savings and leans into artificial intelligence.",
+    "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Canada Services PMI Weakens in November, Sixth Month Running in Contraction",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-03T15:24:00+00:00",
+    "published_ts": 1796311440.0,
+    "summary": "The S&amp;P Global Canada services purchasing managers index weakened to 47.7 last month from 48.1 in October, marking the steepest rate of decline since August.",
+    "link": "https://www.wsj.com/economy/central-banking/canada-services-pmi-weakens-to-47-7-in-november-a-sixth-month-running-in-contraction-79e1790f?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-03T14:18:00+00:00",
+    "published_ts": 1796307480.0,
+    "summary": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
+    "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
+    "category": "Fixed Income",
     "priority": 1
   },
   {
@@ -253,17 +374,6 @@
     "priority": 1
   },
   {
-    "title": "Nvidia\u2019s boardroom drama heads to the Senate. This time, the cameras are on.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-03T12:28:00+00:00",
-    "published_ts": 1796300880.0,
-    "summary": "Jensen Huang\u2019s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
-    "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
     "title": "Greenspan and Buffett Embodied Peak Human",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
@@ -275,17 +385,6 @@
     "priority": 1
   },
   {
-    "title": "How Jensen Huang Operates as Silicon Valley\u2019s Most Powerful Deal Maker",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-03T10:04:43+00:00",
-    "published_ts": 1796292283.0,
-    "summary": "Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry\u2019s artificial intelligence boom.",
-    "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
     "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -293,72 +392,6 @@
     "published_ts": 1796265870.0,
     "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
     "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-    "source": "NYT",
-    "feed": "NYT \u2014 Economy",
-    "published": "2026-12-02T18:53:17+00:00",
-    "published_ts": 1796237597.0,
-    "summary": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.",
-    "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "California Judge Likely to Rule Against Tesla in Racism Case",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-02T18:17:49+00:00",
-    "published_ts": 1796235469.0,
-    "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
-    "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-02T16:46:00+00:00",
-    "published_ts": 1796229960.0,
-    "summary": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
-    "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
-    "category": "Fixed Income",
-    "priority": 1
-  },
-  {
-    "title": "ADP Says Private-Sector Hiring Climbed Again in November",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-02T13:46:00+00:00",
-    "published_ts": 1796219160.0,
-    "summary": "Private companies added a net 76,000 jobs in November, compared with a revised 67,000 jobs in October, and economists\u2019 projections of 75,000 new jobs.",
-    "link": "https://www.wsj.com/economy/jobs/adp-says-private-sector-hiring-climbed-again-in-november-12b87cbd?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-02T13:21:54+00:00",
-    "published_ts": 1796217714.0,
-    "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-    "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-02T11:45:00+00:00",
-    "published_ts": 1796211900.0,
-    "summary": "The eurozone\u2019s unemployment rate rose unexpectedly in October amid mounting pressures on businesses from higher interest rates and energy prices.",
-    "link": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6?mod=rss_socialeconomyfeed",
     "category": "Economy",
     "priority": 1
   },
@@ -403,39 +436,6 @@
     "published_ts": 1795786183.0,
     "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
     "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-11-27T13:21:56+00:00",
-    "published_ts": 1795785716.0,
-    "summary": "The November sell-off has so far pushed the S&amp;P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Semiconductor chips are the new oil. Here's why",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-11-26T17:52:15+00:00",
-    "published_ts": 1795715535.0,
-    "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-    "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-11-25T20:00:00+00:00",
-    "published_ts": 1795636800.0,
-    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "category": "Fed",
     "priority": 1
   }
