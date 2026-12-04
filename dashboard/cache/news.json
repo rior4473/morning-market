@@ -44,14 +44,47 @@
     "priority": 3
   },
   {
-    "title": "Dollar General earnings analysis: questions answered and next catalysts",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-03T20:54:50.200652+00:00",
-    "published_ts": 1796331290.200652,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/dollar-general-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065337",
-    "category": "Equities",
+    "title": "India Central Bank\u2019s Jumbo Rate Hike Means It\u2019s Serious About Inflation",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-04T08:43:00+00:00",
+    "published_ts": 1796373780.0,
+    "summary": "India\u2019s central bank delivered a larger-than-usual rate hike, signaling its determination to keep inflation in check.",
+    "link": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-04T06:03:37+00:00",
+    "published_ts": 1796364217.0,
+    "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-04T04:52:09+00:00",
+    "published_ts": 1796359929.0,
+    "summary": "The Federal Reserve is expected to raise interest rates next week, despite President Trump\u2019s ongoing push for lower borrowing costs.",
+    "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "The big November jobs report will be released Friday. Here's what to expect",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-03T21:28:10+00:00",
+    "published_ts": 1796333290.0,
+    "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+    "category": "Economy",
     "priority": 2
   },
   {
@@ -143,17 +176,6 @@
     "priority": 2
   },
   {
-    "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-11-26T12:46:55+00:00",
-    "published_ts": 1795697215.0,
-    "summary": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington.",
-    "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-    "category": "Geopolitics",
-    "priority": 2
-  },
-  {
     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
     "source": "Federal Reserve",
     "feed": "Federal Reserve",
@@ -209,57 +231,79 @@
     "priority": 2
   },
   {
-    "title": "American Eagle earnings analysis: questions answered and next catalysts",
+    "title": "Europe\u2019s STOXX 600 muted ahead of US jobs data; AI growth doubts hit tech",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-03T20:54:50.200704+00:00",
-    "published_ts": 1796331290.200704,
+    "published": "2026-12-04T10:33:34.988971+00:00",
+    "published_ts": 1796380414.988971,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/american-eagle-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065334",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "C3.ai earnings analysis: questions answered and next catalysts",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-03T20:54:50.200687+00:00",
-    "published_ts": 1796331290.200687,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/c3ai-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065335",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Kroger earnings analysis: questions answered and next catalysts",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-03T20:54:50.200671+00:00",
-    "published_ts": 1796331290.200671,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/kroger-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065336",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-03T20:41:09+00:00",
-    "published_ts": 1796330469.0,
-    "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
-    "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+    "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405",
     "category": "Economy",
     "priority": 1
   },
   {
-    "title": "How Warren Buffett\u2019s stock-selection strategy can live forever",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-03T20:36:00+00:00",
-    "published_ts": 1796330160.0,
-    "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway\u2019s long-term return",
-    "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+    "title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-04T10:21:45+00:00",
+    "published_ts": 1796379705.0,
+    "summary": "SoftBank, big investor in ChatGPT maker, drops 7%",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-04T10:14:00+00:00",
+    "published_ts": 1796379240.0,
+    "summary": "Stronger-than-expected growth in the U.S. is set to drive an acceleration in global economic activity next year as the impact of the artificial-intelligence boom broadens.",
+    "link": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-04T09:46:44+00:00",
+    "published_ts": 1796377604.0,
+    "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-04T01:49:17+00:00",
+    "published_ts": 1796348957.0,
+    "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+    "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-03T22:50:01+00:00",
+    "published_ts": 1796338201.0,
+    "summary": "Trump said the pair discussed the economy and the labor market.",
+    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-03T21:00:00+00:00",
+    "published_ts": 1796331600.0,
+    "summary": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes",
+    "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
     "category": "Geopolitics",
     "priority": 1
   },
@@ -283,28 +327,6 @@
     "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
     "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
     "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-03T19:23:05+00:00",
-    "published_ts": 1796325785.0,
-    "summary": "The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.",
-    "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-    "category": "Crypto",
-    "priority": 1
-  },
-  {
-    "title": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-03T19:22:42+00:00",
-    "published_ts": 1796325762.0,
-    "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
-    "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-    "category": "Crypto",
     "priority": 1
   },
   {
@@ -363,39 +385,6 @@
     "priority": 1
   },
   {
-    "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-03T12:47:00+00:00",
-    "published_ts": 1796302020.0,
-    "summary": "Royal Bank of Canada joined several of the country\u2019s other big banks in lifting its dividend payout as capital levels remained strong and earnings continued to climb in the latest quarter.",
-    "link": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Greenspan and Buffett Embodied Peak Human",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-03T11:13:00+00:00",
-    "published_ts": 1796296380.0,
-    "summary": "Plus, AI\u2019s revenue effects, productivity and interest rates, and an economics retraction.",
-    "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-03T02:44:30+00:00",
-    "published_ts": 1796265870.0,
-    "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -429,14 +418,25 @@
     "priority": 1
   },
   {
-    "title": "Liesman: Nvidia whiplash tests Kevin Warsh\u2019s push to read market signals",
+    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
     "source": "CNBC",
     "feed": "CNBC \u2014 Finance",
-    "published": "2026-11-27T13:29:43+00:00",
-    "published_ts": 1795786183.0,
-    "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-    "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-    "category": "Fed",
+    "published": "2026-11-27T13:21:56+00:00",
+    "published_ts": 1795785716.0,
+    "summary": "The November sell-off has so far pushed the S&amp;P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Semiconductor chips are the new oil. Here's why",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Finance",
+    "published": "2026-11-26T17:52:15+00:00",
+    "published_ts": 1795715535.0,
+    "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+    "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+    "category": "Commodities",
     "priority": 1
   }
 ]
