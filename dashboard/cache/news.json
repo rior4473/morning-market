@@ -36,8 +36,8 @@
     "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-07T10:03:01+00:00",
-    "published_ts": 1796637781.0,
+    "published": "2026-12-07T10:03:02+00:00",
+    "published_ts": 1796637782.0,
     "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank\u2019s strategy to tame inflation.",
     "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
     "category": "Fed",
@@ -53,6 +53,50 @@
     "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
     "category": "Fed",
     "priority": 3
+  },
+  {
+    "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-08T06:00:01+00:00",
+    "published_ts": 1796709601.0,
+    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
+    "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
+    "title": "Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-08T04:12:00+00:00",
+    "published_ts": 1796703120.0,
+    "summary": "The Reserve Bank of Australia left interest rates steady Tuesday as policy makers took time to assess the impact of five rate increases since February.",
+    "link": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-holds-rates-steady-but-remains-vigilant-on-inflation-96dcd4da?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-08T04:08:35+00:00",
+    "published_ts": 1796702915.0,
+    "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+    "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-08T03:23:00+00:00",
+    "published_ts": 1796700180.0,
+    "summary": "Japan\u2019s economy contracted more than first estimated as exports weakened and inflation squeezed spending in the third quarter, but that won\u2019t be enough to derail an interest-rate hike next week.",
+    "link": "https://www.wsj.com/economy/japan-economy-shrank-more-than-initially-thought-in-third-quarter-9277983b?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 2
   },
   {
     "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
@@ -107,17 +151,6 @@
     "summary": "The eurozone\u2019s economy proved relatively resilient, though higher interest rates and a recession in France point to challenges ahead.",
     "link": "https://www.wsj.com/economy/eurozone-economy-continues-resilient-streak-despite-headwinds-from-iran-war-70366eab?mod=rss_socialeconomyfeed",
     "category": "Geopolitics",
-    "priority": 2
-  },
-  {
-    "title": "Now six months on the job, Fed Chairman Kevin Warsh is dealing with skepticism from other central-bank officials over his strategy of saying less",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-07T10:30:00+00:00",
-    "published_ts": 1796639400.0,
-    "summary": "The Fed chairman, who will oversee his fifth policy meeting this week, faces skepticism from other officials over his strategy of saying less.",
-    "link": "https://www.wsj.com/economy/central-banking/kevin-warsh-federal-reserve-vision-dfbb1673?mod=rss_socialeconomyfeed",
-    "category": "Fed",
     "priority": 2
   },
   {
@@ -253,18 +286,18 @@
     "priority": 2
   },
   {
-    "title": "Australia\u2019s Northern Star rebuffs revised $25.9 billion Gold Fields takeover bid",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-08T00:38:23.500651+00:00",
-    "published_ts": 1796690303.500651,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945",
+    "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-08T06:54:28+00:00",
+    "published_ts": 1796712868.0,
+    "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan\u2019s efforts to attract foreign investments from the United States and others.",
+    "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
     "category": "Commodities",
     "priority": 1
   },
   {
-    "title": "Twitchy Trading Strategies Are Fueling Market Volatility",
+    "title": "The Feedback Loops and Risky Bets Driving the Stock Market\u2019s Wild Swings",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
     "published": "2026-12-08T00:00:00+00:00",
@@ -272,17 +305,6 @@
     "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
     "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
     "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-07T23:43:32+00:00",
-    "published_ts": 1796687012.0,
-    "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-    "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-    "category": "Markets",
     "priority": 1
   },
   {
@@ -322,8 +344,8 @@
     "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-07T18:24:15+00:00",
-    "published_ts": 1796667855.0,
+    "published": "2026-12-07T18:24:16+00:00",
+    "published_ts": 1796667856.0,
     "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration\u2019s rollback of regulations.",
     "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
     "category": "Geopolitics",
@@ -415,28 +437,6 @@
     "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
     "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
     "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-04T13:25:44+00:00",
-    "published_ts": 1796390744.0,
-    "summary": "Trump said the pair discussed the economy and the labor market.",
-    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-    "source": "NYT",
-    "feed": "NYT \u2014 Economy",
-    "published": "2026-12-04T10:45:02+00:00",
-    "published_ts": 1796381102.0,
-    "summary": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.",
-    "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-    "category": "Economy",
     "priority": 1
   }
 ]
