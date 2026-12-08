@@ -1,12 +1,12 @@
 [
   {
-    "title": "U.S. Treasury Yields Steady",
+    "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-07T19:27:00+00:00",
-    "published_ts": 1796671620.0,
-    "summary": "U.S. Treasury yields stabilized at high levels ahead of an expected interest-rate increase by the Federal Reserve this week, while eurozone bond yields fell.",
-    "link": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_socialeconomyfeed",
+    "published": "2026-12-08T21:53:00+00:00",
+    "published_ts": 1796766780.0,
+    "summary": "Treasury yields turned higher as investors were pondering the Federal Reserve\u2019s monetary policy outlook beyond a widely anticipated 25-basis-point interest-rate increase this week.",
+    "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_socialeconomyfeed",
     "category": "Fed",
     "priority": 5
   },
@@ -35,7 +35,7 @@
   {
     "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-07T10:03:02+00:00",
     "published_ts": 1796637782.0,
     "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank\u2019s strategy to tame inflation.",
@@ -55,58 +55,47 @@
     "priority": 3
   },
   {
-    "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-08T06:00:01+00:00",
-    "published_ts": 1796709601.0,
-    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
-    "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-    "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "Reserve Bank of Australia Holds Rates Steady but Remains Vigilant on Inflation",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-08T04:12:00+00:00",
-    "published_ts": 1796703120.0,
-    "summary": "The Reserve Bank of Australia left interest rates steady Tuesday as policy makers took time to assess the impact of five rate increases since February.",
-    "link": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-holds-rates-steady-but-remains-vigilant-on-inflation-96dcd4da?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 2
-  },
-  {
-    "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-08T04:08:35+00:00",
-    "published_ts": 1796702915.0,
-    "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-    "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-    "category": "Economy",
-    "priority": 2
-  },
-  {
-    "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-08T03:23:00+00:00",
-    "published_ts": 1796700180.0,
-    "summary": "Japan\u2019s economy contracted more than first estimated as exports weakened and inflation squeezed spending in the third quarter, but that won\u2019t be enough to derail an interest-rate hike next week.",
-    "link": "https://www.wsj.com/economy/japan-economy-shrank-more-than-initially-thought-in-third-quarter-9277983b?mod=rss_socialeconomyfeed",
+    "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-08T22:06:00+00:00",
+    "published_ts": 1796767560.0,
+    "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+    "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
     "category": "Fed",
     "priority": 2
   },
   {
-    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+    "title": "Has inflation peaked? This bond giant says yes.",
     "source": "MarketWatch",
     "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-07T21:45:00+00:00",
-    "published_ts": 1796679900.0,
-    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "published": "2026-12-08T21:56:00+00:00",
+    "published_ts": 1796766960.0,
+    "summary": "Pimco has made a bold contrarian call. Here\u2019s what investors need to consider.",
+    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
     "category": "Fixed Income",
+    "priority": 2
+  },
+  {
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-08T14:32:57+00:00",
+    "published_ts": 1796740377.0,
+    "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-08T10:30:00+00:00",
+    "published_ts": 1796725800.0,
+    "summary": "With Chairman Kevin Warsh saying less, central-bank officials\u2019 projections might be the best guide to what comes next.",
+    "link": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9?mod=rss_socialeconomyfeed",
+    "category": "Fed",
     "priority": 2
   },
   {
@@ -129,28 +118,6 @@
     "summary": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
     "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
     "category": "Economy",
-    "priority": 2
-  },
-  {
-    "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-07T18:39:32+00:00",
-    "published_ts": 1796668772.0,
-    "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-    "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
-    "title": "Eurozone Economy Continues Resilient Streak Despite Headwinds From Iran War",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-07T11:38:00+00:00",
-    "published_ts": 1796643480.0,
-    "summary": "The eurozone\u2019s economy proved relatively resilient, though higher interest rates and a recession in France point to challenges ahead.",
-    "link": "https://www.wsj.com/economy/eurozone-economy-continues-resilient-streak-despite-headwinds-from-iran-war-70366eab?mod=rss_socialeconomyfeed",
-    "category": "Geopolitics",
     "priority": 2
   },
   {
@@ -205,17 +172,6 @@
     "published_ts": 1796158800.0,
     "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve\u2019s instant payments infrastructure",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
-    "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-01T11:23:18+00:00",
-    "published_ts": 1796124198.0,
-    "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
     "category": "Fed",
     "priority": 2
   },
@@ -286,14 +242,157 @@
     "priority": 2
   },
   {
+    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-08T22:30:11.808660+00:00",
+    "published_ts": 1796769011.80866,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Navan raises fiscal 2027 forecast on steady corporate travel demand",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-08T22:30:11.808562+00:00",
+    "published_ts": 1796769011.808562,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/navan-raises-fiscal-2027-forecast-on-steady-corporate-travel-demand-5074845",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "BlackRock CFO says private credit outperforming despite industry-wide pressures",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-08T22:30:11.808541+00:00",
+    "published_ts": 1796769011.808541,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/blackrock-cfo-says-private-credit-outperforming-despite-industrywide-pressures-5074748",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-08T22:13:36+00:00",
+    "published_ts": 1796768016.0,
+    "summary": "The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.",
+    "link": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+    "category": "Crypto",
+    "priority": 1
+  },
+  {
+    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-08T21:49:12+00:00",
+    "published_ts": 1796766552.0,
+    "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
+    "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+    "category": "Fixed Income",
+    "priority": 1
+  },
+  {
+    "title": "Markets Waver As Fed Decision Looms",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-08T21:37:00+00:00",
+    "published_ts": 1796765820.0,
+    "summary": "Plus, SpaceX rebounds and AutoZone hits a speed bump",
+    "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Peterson: Why this could be the last boring Fed meeting",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-08T16:05:05+00:00",
+    "published_ts": 1796745905.0,
+    "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Canada\u2019s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-08T16:04:00+00:00",
+    "published_ts": 1796745840.0,
+    "summary": "Canada\u2019s trade surplus with the world narrowed slightly in October with a drop in exports of aircraft and gold to the U.S.",
+    "link": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-08T16:03:50+00:00",
+    "published_ts": 1796745830.0,
+    "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration\u2019s rollback of regulations.",
+    "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "The Secret Money Behind Trump\u2019s D.C. Makeover",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-08T14:18:22+00:00",
+    "published_ts": 1796739502.0,
+    "summary": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump\u2019s pet projects in the capital.",
+    "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-08T11:27:00+00:00",
+    "published_ts": 1796729220.0,
+    "summary": "Plus, Tesla\u2019s failure to launch",
+    "link": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
     "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-08T06:54:28+00:00",
-    "published_ts": 1796712868.0,
+    "published": "2026-12-08T11:24:12+00:00",
+    "published_ts": 1796729052.0,
     "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan\u2019s efforts to attract foreign investments from the United States and others.",
     "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
     "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "German Industrial Production Slumps Ahead of ECB Rate Call",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-08T10:37:00+00:00",
+    "published_ts": 1796726220.0,
+    "summary": "A slump in Germany\u2019s automotive industry was largely to blame for the fall, as the country\u2019s largest industrial sector continues to grapple with a large-scale restructuring.",
+    "link": "https://www.wsj.com/economy/global/german-industrial-production-slumps-ahead-of-ecb-rate-call-1662016e?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Overseas Investments Fall in 2026 as Strategic Sectors Lose Momentum, OECD Says",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-08T08:56:00+00:00",
+    "published_ts": 1796720160.0,
+    "summary": "Early estimates suggest that overseas investments in 2026 saw a sharp drop in new commitments.",
+    "link": "https://www.wsj.com/economy/global/overseas-investments-fall-in-2026-as-strategic-sectors-lose-momentum-oecd-says-174e8280?mod=rss_socialeconomyfeed",
+    "category": "Economy",
     "priority": 1
   },
   {
@@ -319,58 +418,14 @@
     "priority": 1
   },
   {
-    "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-07T21:30:00+00:00",
-    "published_ts": 1796679000.0,
-    "summary": "Micron\u2019s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-    "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-07T19:53:26+00:00",
-    "published_ts": 1796673206.0,
-    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
-    "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-07T18:24:16+00:00",
-    "published_ts": 1796667856.0,
-    "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration\u2019s rollback of regulations.",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-07T15:18:30+00:00",
     "published_ts": 1796656710.0,
     "summary": "Nvidia\u2019s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
     "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
     "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "\u2018The Odyssey\u2019 Leads Golden Globe Nominations",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-07T15:06:46+00:00",
-    "published_ts": 1796656006.0,
-    "summary": "Christopher Nolan\u2019s adaptation of Homer\u2019s monumental poem received nine nods. \u201cLa Bola Negra\u201d and \u201cThe Invite\u201d received seven nominations each.",
-    "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
-    "category": "Commodities",
     "priority": 1
   },
   {
@@ -382,61 +437,6 @@
     "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
     "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-05T16:58:33+00:00",
-    "published_ts": 1796489913.0,
-    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Federal Reserve Board announces approval of application by First Bancorp",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-12-04T21:30:00+00:00",
-    "published_ts": 1796419800.0,
-    "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "How One Walmart Executive Changed Card Fees Everywhere",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-04T17:01:00+00:00",
-    "published_ts": 1796403660.0,
-    "summary": "Mike Cook wanted lower fees and more options for debit cards and credit cards. \u201cTo be a great negotiator, you have to be someone who\u2019s not afraid of conflict.\u201d",
-    "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
-    "source": "NYT",
-    "feed": "NYT \u2014 Economy",
-    "published": "2026-12-04T16:22:59+00:00",
-    "published_ts": 1796401379.0,
-    "summary": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
-    "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-04T13:57:27+00:00",
-    "published_ts": 1796392647.0,
-    "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-    "category": "Geopolitics",
     "priority": 1
   }
 ]
