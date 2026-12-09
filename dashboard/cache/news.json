@@ -33,6 +33,28 @@
     "priority": 4
   },
   {
+    "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-09T03:15:59+00:00",
+    "published_ts": 1796786159.0,
+    "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Dollar Gains Appear Limited Ahead of Fed",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-09T01:38:00+00:00",
+    "published_ts": 1796780280.0,
+    "summary": "The dollar\u2019s upside looks limited with substantial Fed tightening already priced in, while softer inflation could trigger a sharper pullback, OCBC said.",
+    "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
     "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
     "source": "NYT",
     "feed": "NYT \u2014 Economy",
@@ -55,24 +77,57 @@
     "priority": 3
   },
   {
-    "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-08T22:06:00+00:00",
-    "published_ts": 1796767560.0,
-    "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
-    "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+    "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-09T03:57:22+00:00",
+    "published_ts": 1796788642.0,
+    "summary": "President Trump reached out to members of the Federal Reserve\u2019s Board of Governors on Saturday evening, according to people familiar with the matter.",
+    "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
     "category": "Fed",
     "priority": 2
   },
   {
-    "title": "Has inflation peaked? This bond giant says yes.",
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-09T03:01:08+00:00",
+    "published_ts": 1796785268.0,
+    "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
+    "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "Reserve Bank of New Zealand Raises Rates, Points to More on Horizon",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-09T02:20:00+00:00",
+    "published_ts": 1796782800.0,
+    "summary": "The central bank signaled further increases were likely as inflation remained elevated.",
+    "link": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
     "source": "MarketWatch",
     "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-08T21:56:00+00:00",
-    "published_ts": 1796766960.0,
-    "summary": "Pimco has made a bold contrarian call. Here\u2019s what investors need to consider.",
-    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+    "published": "2026-12-09T02:15:00+00:00",
+    "published_ts": 1796782500.0,
+    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
+    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-08T22:56:25+00:00",
+    "published_ts": 1796770585.0,
+    "summary": "S&amp;P is reviewing Nvidia\u2019s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
     "category": "Fixed Income",
     "priority": 2
   },
@@ -88,20 +143,9 @@
     "priority": 2
   },
   {
-    "title": "Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-08T10:30:00+00:00",
-    "published_ts": 1796725800.0,
-    "summary": "With Chairman Kevin Warsh saying less, central-bank officials\u2019 projections might be the best guide to what comes next.",
-    "link": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-12-07T20:42:19+00:00",
     "published_ts": 1796676139.0,
     "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
@@ -242,36 +286,47 @@
     "priority": 2
   },
   {
-    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+    "title": "KKR and Blackstone in lead running to become Tepco strategic partner- Reuters",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-08T22:30:11.808660+00:00",
-    "published_ts": 1796769011.80866,
+    "published": "2026-12-09T05:22:05.120406+00:00",
+    "published_ts": 1796793725.120406,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
+    "link": "https://www.investing.com/news/stock-market-news/kkr-and-blackstone-in-lead-running-to-become-tepco-strategic-partner-reuters-93CH-5075370",
     "category": "Economy",
     "priority": 1
   },
   {
-    "title": "Navan raises fiscal 2027 forecast on steady corporate travel demand",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-08T22:30:11.808562+00:00",
-    "published_ts": 1796769011.808562,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/navan-raises-fiscal-2027-forecast-on-steady-corporate-travel-demand-5074845",
-    "category": "Economy",
+    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-09T04:59:38+00:00",
+    "published_ts": 1796792378.0,
+    "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+    "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+    "category": "Geopolitics",
     "priority": 1
   },
   {
-    "title": "BlackRock CFO says private credit outperforming despite industry-wide pressures",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-08T22:30:11.808541+00:00",
-    "published_ts": 1796769011.808541,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/blackrock-cfo-says-private-credit-outperforming-despite-industrywide-pressures-5074748",
-    "category": "Economy",
+    "title": "China\u2019s Inflationary Momentum Fades as Domestic Demand Stays Subdued",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-09T04:28:00+00:00",
+    "published_ts": 1796790480.0,
+    "summary": "China\u2019s consumer and producer inflation slowed in November, with prices falling from the previous month on both measures as domestic demand remained subdued.",
+    "link": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6?mod=rss_socialeconomyfeed",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-09T00:43:18+00:00",
+    "published_ts": 1796776998.0,
+    "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+    "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+    "category": "Markets",
     "priority": 1
   },
   {
@@ -283,17 +338,6 @@
     "summary": "The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.",
     "link": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
     "category": "Crypto",
-    "priority": 1
-  },
-  {
-    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-08T21:49:12+00:00",
-    "published_ts": 1796766552.0,
-    "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
-    "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-    "category": "Fixed Income",
     "priority": 1
   },
   {
@@ -310,7 +354,7 @@
   {
     "title": "Peterson: Why this could be the last boring Fed meeting",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Economy",
     "published": "2026-12-08T16:05:05+00:00",
     "published_ts": 1796745905.0,
     "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
@@ -327,17 +371,6 @@
     "summary": "Canada\u2019s trade surplus with the world narrowed slightly in October with a drop in exports of aircraft and gold to the U.S.",
     "link": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed",
     "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-08T16:03:50+00:00",
-    "published_ts": 1796745830.0,
-    "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration\u2019s rollback of regulations.",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-    "category": "Geopolitics",
     "priority": 1
   },
   {
@@ -396,46 +429,13 @@
     "priority": 1
   },
   {
-    "title": "The Feedback Loops and Risky Bets Driving the Stock Market\u2019s Wild Swings",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-08T00:00:00+00:00",
-    "published_ts": 1796688000.0,
-    "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
-    "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
     "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-07T23:32:10+00:00",
-    "published_ts": 1796686330.0,
+    "feed": "NYT \u2014 Economy",
+    "published": "2026-12-07T23:32:11+00:00",
+    "published_ts": 1796686331.0,
     "summary": "Budget cuts by the Federal Housing Finance Agency\u2019s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency\u2019s inspector general.",
     "link": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-    "source": "NYT",
-    "feed": "NYT \u2014 Economy",
-    "published": "2026-12-07T15:18:30+00:00",
-    "published_ts": 1796656710.0,
-    "summary": "Nvidia\u2019s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
-    "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-06T15:06:45+00:00",
-    "published_ts": 1796569605.0,
-    "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
     "category": "Economy",
     "priority": 1
   }
