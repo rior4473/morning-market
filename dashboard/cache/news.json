@@ -1,5 +1,16 @@
 [
   {
+    "title": "U.S. Treasury Yields Turn Higher as Investors Absorb Fed\u2019s Hawkish Shift",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-10T07:11:00+00:00",
+    "published_ts": 1796886660.0,
+    "summary": "Treasury yields turned marginally higher, reversing the slide seen after the Federal Reserve\u2019s 25-basis-point interest-rate hike and signals of more tightening to come.",
+    "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 4
+  },
+  {
     "title": "The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today\u2019s What\u2019s News newsletter:",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -44,6 +55,17 @@
     "priority": 4
   },
   {
+    "title": "The Federal Reserve signaled on Wednesday that it will need to raise interest rates more than it expected to cool a booming economy while betting it can avoid causing much pain in the job market",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-10T02:16:00+00:00",
+    "published_ts": 1796868960.0,
+    "summary": "Chairman Kevin Warsh is trying to tame stubborn inflation, but the president wants low interest rates.",
+    "link": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
     "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
@@ -68,7 +90,7 @@
   {
     "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-12-09T22:31:06+00:00",
     "published_ts": 1796855466.0,
     "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
@@ -143,17 +165,6 @@
     "priority": 3
   },
   {
-    "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-10T01:36:49.123835+00:00",
-    "published_ts": 1796866609.123835,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "Brazil\u2019s Central Bank Keeps Rates Steady",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -167,7 +178,7 @@
   {
     "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Economy",
     "published": "2026-12-09T22:59:12+00:00",
     "published_ts": 1796857152.0,
     "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
@@ -211,7 +222,7 @@
   {
     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-12-09T22:10:57+00:00",
     "published_ts": 1796854257.0,
     "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
@@ -222,7 +233,7 @@
   {
     "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Economy",
     "published": "2026-12-09T21:38:45+00:00",
     "published_ts": 1796852325.0,
     "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
@@ -418,25 +429,14 @@
     "priority": 2
   },
   {
-    "title": "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-10T01:03:00+00:00",
-    "published_ts": 1796864580.0,
-    "summary": "Software maker\u2019s revenue projections, growth rate are red flags for investors.",
-    "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-10T00:25:35+00:00",
-    "published_ts": 1796862335.0,
-    "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-    "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-    "category": "Geopolitics",
+    "title": "UBS upgrades bioMerieux to \u2019buy\u2019 as it sees 2027 earnings rebound",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-10T09:15:31.147412+00:00",
+    "published_ts": 1796894131.147412,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/ubs-upgrades-biomerieux-to-buy-as-it-sees-2027-earnings-rebound-5078448",
+    "category": "Equities",
     "priority": 1
   }
 ]
