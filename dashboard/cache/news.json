@@ -1,11 +1,11 @@
 [
   {
-    "title": "U.S. Treasury Yields Turn Higher as Investors Absorb Fed\u2019s Hawkish Shift",
+    "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-10T07:11:00+00:00",
-    "published_ts": 1796886660.0,
-    "summary": "Treasury yields turned marginally higher, reversing the slide seen after the Federal Reserve\u2019s 25-basis-point interest-rate hike and signals of more tightening to come.",
+    "published": "2026-12-10T20:56:00+00:00",
+    "published_ts": 1796936160.0,
+    "summary": "The U.S. Treasury yield curve flattened as investors brace for a potentially lengthy fight against inflation.",
     "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7?mod=rss_socialeconomyfeed",
     "category": "Fed",
     "priority": 4
@@ -14,32 +14,10 @@
     "title": "The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today\u2019s What\u2019s News newsletter:",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-09T22:45:00+00:00",
-    "published_ts": 1796856300.0,
+    "published": "2026-12-10T15:50:00+00:00",
+    "published_ts": 1796917800.0,
     "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010.",
     "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 4
-  },
-  {
-    "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-09T20:22:00+00:00",
-    "published_ts": 1796847720.0,
-    "summary": "Treasury yields rose briefly before turning lower again after the Federal Reserve raised interest rates as expected and indicated more tightening ahead.",
-    "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 4
-  },
-  {
-    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-04T15:52:20+00:00",
-    "published_ts": 1796399540.0,
-    "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
     "category": "Fed",
     "priority": 4
   },
@@ -55,35 +33,90 @@
     "priority": 4
   },
   {
-    "title": "The Federal Reserve signaled on Wednesday that it will need to raise interest rates more than it expected to cool a booming economy while betting it can avoid causing much pain in the job market",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-10T02:16:00+00:00",
-    "published_ts": 1796868960.0,
-    "summary": "Chairman Kevin Warsh is trying to tame stubborn inflation, but the president wants low interest rates.",
-    "link": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed",
+    "title": "Gold prices head for weekly loss as firm dollar, Fed tightening outlook weigh",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-11T04:34:42.020908+00:00",
+    "published_ts": 1796963682.020908,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
     "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-10T22:57:36+00:00",
+    "published_ts": 1796943456.0,
+    "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "category": "Economy",
+    "priority": 3
+  },
+  {
+    "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-10T21:58:00+00:00",
+    "published_ts": 1796939880.0,
+    "summary": "Thursday\u2019s inflation report reinforced bets that the central bank will keep fighting inflation through a series of interest-rate hikes, possibly overdoing it.",
+    "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-10T21:39:00+00:00",
+    "published_ts": 1796938740.0,
+    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI\u2019s debt lifeline.",
+    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Despite Trump\u2019s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-10T17:27:48+00:00",
+    "published_ts": 1796923668.0,
+    "summary": "Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.",
+    "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Do High Interest Rates Actually Bring Down Prices?",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-10T10:43:20+00:00",
+    "published_ts": 1796899400.0,
+    "summary": "The Federal Reserve\u2019s main tool to fight inflation isn\u2019t always as effective as it would like.",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-10T09:58:08+00:00",
+    "published_ts": 1796896688.0,
+    "summary": "Dow drops more than 1,500 points after November inflation report, AI financing woes add to worries",
+    "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+    "category": "Economy",
     "priority": 3
   },
   {
     "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-10T00:44:30+00:00",
     "published_ts": 1796863470.0,
     "summary": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump\u2019s calls for rate cuts.",
-    "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
-    "title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-09T23:17:22+00:00",
-    "published_ts": 1796858242.0,
-    "summary": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
-    "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+    "link": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
     "category": "Fed",
     "priority": 3
   },
@@ -99,46 +132,13 @@
     "priority": 3
   },
   {
-    "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-09T22:27:00+00:00",
-    "published_ts": 1796855220.0,
-    "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It\u2019s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-    "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
-    "title": "The Fed raised interest rates by a quarter point, ignoring an appeal from Trump to cut rates instead",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-09T21:42:00+00:00",
-    "published_ts": 1796852520.0,
-    "summary": "Officials\u2019 projections of higher rates next year reflect concerns of more stubborn inflation, days after President Trump privately pressed Fed governors to cut rates.",
-    "link": "https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
     "title": "What a Fed rate increase means for credit cards, mortgages and more.",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-09T19:09:07+00:00",
     "published_ts": 1796843347.0,
     "summary": "",
     "link": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
-    "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-09T10:11:52+00:00",
-    "published_ts": 1796811112.0,
-    "summary": "Stocks pare losses as investors turn focus to central bank's plans for 2027",
-    "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
     "category": "Fed",
     "priority": 3
   },
@@ -154,25 +154,58 @@
     "priority": 3
   },
   {
-    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
     "source": "NYT",
-    "feed": "NYT \u2014 Economy",
-    "published": "2026-12-07T10:03:02+00:00",
-    "published_ts": 1796637782.0,
-    "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank\u2019s strategy to tame inflation.",
-    "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-    "category": "Fed",
-    "priority": 3
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-10T22:11:47+00:00",
+    "published_ts": 1796940707.0,
+    "summary": "The S&amp;P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
+    "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+    "category": "Economy",
+    "priority": 2
   },
   {
-    "title": "Brazil\u2019s Central Bank Keeps Rates Steady",
+    "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
     "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-09T23:54:00+00:00",
-    "published_ts": 1796860440.0,
-    "summary": "The bank\u2019s monetary committee held the Selic benchmark at 13.75% as inflation risks remain elevated.",
-    "link": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71?mod=rss_socialeconomyfeed",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-10T17:38:00+00:00",
+    "published_ts": 1796924280.0,
+    "summary": "Three Democratic-appointed governors questioned the rule, which will allow America\u2019s banks to hold billions of dollars less in capital to protect against economic downturns.",
+    "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-10T17:36:52+00:00",
+    "published_ts": 1796924212.0,
+    "summary": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+    "category": "Commodities",
+    "priority": 2
+  },
+  {
+    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-10T16:51:27+00:00",
+    "published_ts": 1796921487.0,
+    "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
     "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Kevin Warsh\u2019s New Challenge at the Fed",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-10T13:00:38+00:00",
+    "published_ts": 1796907638.0,
+    "summary": "The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?",
+    "link": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
+    "category": "Fed",
     "priority": 2
   },
   {
@@ -187,36 +220,14 @@
     "priority": 2
   },
   {
-    "title": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-09T22:33:00+00:00",
-    "published_ts": 1796855580.0,
-    "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-    "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-    "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-09T22:33:00+00:00",
-    "published_ts": 1796855580.0,
-    "summary": "Major indexes claw back initial declines after Fed signals more rate hikes.",
-    "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "Takeaways from the Fed\u2019s meeting and decision to raise rates.",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-09T22:22:08+00:00",
     "published_ts": 1796854928.0,
     "summary": "",
     "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
-    "category": "Markets",
+    "category": "Economy",
     "priority": 2
   },
   {
@@ -242,20 +253,9 @@
     "priority": 2
   },
   {
-    "title": "Fed Hikes Rates",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-09T21:20:00+00:00",
-    "published_ts": 1796851200.0,
-    "summary": "Plus, investors await Nvidia\u2019s delayed quarterly filing and stocks have a mixed day.",
-    "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-09T20:37:20+00:00",
     "published_ts": 1796848640.0,
     "summary": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
@@ -264,20 +264,9 @@
     "priority": 2
   },
   {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-09T20:11:16+00:00",
-    "published_ts": 1796847076.0,
-    "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
-    "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "The recent stock market slide complicates the Fed\u2019s interest rate plan.",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-09T19:07:49+00:00",
     "published_ts": 1796843269.0,
     "summary": "",
@@ -338,28 +327,6 @@
     "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
     "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
     "category": "Fed",
-    "priority": 2
-  },
-  {
-    "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-04T06:03:37+00:00",
-    "published_ts": 1796364217.0,
-    "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-    "category": "Economy",
-    "priority": 2
-  },
-  {
-    "title": "The big November jobs report will be released Friday. Here's what to expect",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-03T21:28:10+00:00",
-    "published_ts": 1796333290.0,
-    "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-    "category": "Economy",
     "priority": 2
   },
   {
@@ -429,14 +396,47 @@
     "priority": 2
   },
   {
-    "title": "UBS upgrades bioMerieux to \u2019buy\u2019 as it sees 2027 earnings rebound",
+    "title": "Gold vs silver outlook: which metal has the better 2027 setup",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-10T09:15:31.147412+00:00",
-    "published_ts": 1796894131.147412,
+    "published": "2026-12-11T04:34:42.021005+00:00",
+    "published_ts": 1796963682.021005,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/ubs-upgrades-biomerieux-to-buy-as-it-sees-2027-earnings-rebound-5078448",
-    "category": "Equities",
+    "link": "https://www.investing.com/news/stock-market-news/gold-vs-silver-outlook-which-metal-has-the-better-2027-setup-93CH-5081010",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Australian Government\u2019s Budget Cuts Won\u2019t Help RBA",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-11T02:52:00+00:00",
+    "published_ts": 1796957520.0,
+    "summary": "The Australian government\u2019s cuts to spending aren\u2019t likely to do much against a backdrop of surging inflation.",
+    "link": "https://www.wsj.com/pro/central-banking/australian-governments-budget-cuts-wont-help-rba-0eb0e7af?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-11T00:22:24+00:00",
+    "published_ts": 1796948544.0,
+    "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+    "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-10T23:37:59+00:00",
+    "published_ts": 1796945879.0,
+    "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "category": "Economy",
     "priority": 1
   }
 ]
