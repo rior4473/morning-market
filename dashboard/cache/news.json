@@ -1,27 +1,5 @@
 [
   {
-    "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-10T20:56:00+00:00",
-    "published_ts": 1796936160.0,
-    "summary": "The U.S. Treasury yield curve flattened as investors brace for a potentially lengthy fight against inflation.",
-    "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 4
-  },
-  {
-    "title": "The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today\u2019s What\u2019s News newsletter:",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-10T15:50:00+00:00",
-    "published_ts": 1796917800.0,
-    "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010.",
-    "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 4
-  },
-  {
     "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -33,14 +11,25 @@
     "priority": 4
   },
   {
-    "title": "Gold prices head for weekly loss as firm dollar, Fed tightening outlook weigh",
+    "title": "Gold prices bounce as dollar, yields dip amid stock market selloff",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-11T04:34:42.020908+00:00",
-    "published_ts": 1796963682.020908,
+    "published": "2026-12-11T10:51:17.381657+00:00",
+    "published_ts": 1796986277.381657,
     "summary": "",
     "link": "https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
-    "category": "Fed",
+    "category": "Fixed Income",
+    "priority": 3
+  },
+  {
+    "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-11T09:39:00+00:00",
+    "published_ts": 1796981940.0,
+    "summary": "Long-dated Treasury yields fell to two-week lows, while their German counterparts slid to multimonth lows.",
+    "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_socialeconomyfeed",
+    "category": "Fixed Income",
     "priority": 3
   },
   {
@@ -66,17 +55,6 @@
     "priority": 3
   },
   {
-    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-10T21:39:00+00:00",
-    "published_ts": 1796938740.0,
-    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI\u2019s debt lifeline.",
-    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
     "title": "Despite Trump\u2019s Best Efforts, the Fed Pushes Ahead With Higher Rates",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
@@ -90,23 +68,12 @@
   {
     "title": "Do High Interest Rates Actually Bring Down Prices?",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-10T10:43:20+00:00",
     "published_ts": 1796899400.0,
     "summary": "The Federal Reserve\u2019s main tool to fight inflation isn\u2019t always as effective as it would like.",
     "link": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
     "category": "Fed",
-    "priority": 3
-  },
-  {
-    "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-10T09:58:08+00:00",
-    "published_ts": 1796896688.0,
-    "summary": "Dow drops more than 1,500 points after November inflation report, AI financing woes add to worries",
-    "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
-    "category": "Economy",
     "priority": 3
   },
   {
@@ -154,6 +121,28 @@
     "priority": 3
   },
   {
+    "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-11T09:32:00+00:00",
+    "published_ts": 1796981520.0,
+    "summary": "Recession risks are still underpriced by the market \u2014 and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+    "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+    "category": "Geopolitics",
+    "priority": 2
+  },
+  {
+    "title": "Fitch Lifts Global Growth Outlook on AI Boom",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-11T06:10:00+00:00",
+    "published_ts": 1796969400.0,
+    "summary": "The credit ratings company raised its 2026 and 2027 global GDP growth forecasts by 0.2 percentage point each.",
+    "link": "https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
     "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
@@ -162,6 +151,17 @@
     "summary": "The S&amp;P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
     "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
     "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-10T18:22:39+00:00",
+    "published_ts": 1796926959.0,
+    "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+    "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+    "category": "Fed",
     "priority": 2
   },
   {
@@ -178,7 +178,7 @@
   {
     "title": "Inflation Eased in November, but Price Increases Remain Widespread",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-10T17:36:52+00:00",
     "published_ts": 1796924212.0,
     "summary": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
@@ -396,47 +396,47 @@
     "priority": 2
   },
   {
-    "title": "Gold vs silver outlook: which metal has the better 2027 setup",
+    "title": "Tech stocks slip amid broad selloff as AI, rate jitters persist",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-11T04:34:42.021005+00:00",
-    "published_ts": 1796963682.021005,
+    "published": "2026-12-11T10:51:17.381937+00:00",
+    "published_ts": 1796986277.381937,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/gold-vs-silver-outlook-which-metal-has-the-better-2027-setup-93CH-5081010",
+    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-11T10:43:59+00:00",
+    "published_ts": 1796985839.0,
+    "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
     "category": "Commodities",
     "priority": 1
   },
   {
-    "title": "Australian Government\u2019s Budget Cuts Won\u2019t Help RBA",
+    "title": "What Past CEO Scandals Say About Nvidia\u2019s Future",
     "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-11T02:52:00+00:00",
-    "published_ts": 1796957520.0,
-    "summary": "The Australian government\u2019s cuts to spending aren\u2019t likely to do much against a backdrop of surging inflation.",
-    "link": "https://www.wsj.com/pro/central-banking/australian-governments-budget-cuts-wont-help-rba-0eb0e7af?mod=rss_socialeconomyfeed",
-    "category": "Economy",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-11T10:30:00+00:00",
+    "published_ts": 1796985000.0,
+    "summary": "History suggests that corporate governance changes are paramount to successful recovery.",
+    "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+    "category": "Markets",
     "priority": 1
   },
   {
-    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-11T00:22:24+00:00",
-    "published_ts": 1796948544.0,
-    "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-    "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-10T23:37:59+00:00",
-    "published_ts": 1796945879.0,
-    "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-    "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-    "category": "Economy",
+    "title": "Stock Market News Today: Broad Selloff Reverberates Around the World",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-11T10:06:26+00:00",
+    "published_ts": 1796983586.0,
+    "summary": "U.S. stocks set to stabilize",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+    "category": "Equities",
     "priority": 1
   }
 ]
