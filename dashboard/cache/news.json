@@ -99,6 +99,17 @@
     "priority": 3
   },
   {
+    "title": "Until inflation is beaten, the Federal Reserve will be a threat to economic growth, writes @greg_ip",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-12T10:30:00+00:00",
+    "published_ts": 1797071400.0,
+    "summary": "Until inflation is beaten, the Federal Reserve will be a threat to economic growth.",
+    "link": "https://www.wsj.com/economy/central-banking/recession-risk-is-rising-heres-when-to-worry-bc968558?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
     "title": "Treasury Yields Bounce Back Up as Stocks Recover",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -123,7 +134,7 @@
   {
     "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-12-11T19:52:02+00:00",
     "published_ts": 1797018722.0,
     "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
@@ -140,28 +151,6 @@
     "summary": "A heavy slate of policymakers will announce rate decisions, headlined by the Bank of England, European Central Bank and Bank of Japan.",
     "link": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae?mod=rss_socialeconomyfeed",
     "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-11T14:32:03+00:00",
-    "published_ts": 1796999523.0,
-    "summary": "The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela\u2019s exports of natural resources.",
-    "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-    "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "Fitch Lifts Global Growth Outlook on AI Boom",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-11T06:10:00+00:00",
-    "published_ts": 1796969400.0,
-    "summary": "The credit ratings company raised its 2026 and 2027 global GDP growth forecasts by 0.2 percentage point each.",
-    "link": "https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 2
   },
   {
@@ -374,46 +363,35 @@
     "priority": 2
   },
   {
-    "title": "Keo Energy eyes Nasdaq IPO to fund Venezuela oil revival - Bloomberg",
+    "title": "Exclusive-Bridgewater China stumbles, investor letters show, as \u2019all-weather\u2019 strategy tested",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-12T04:25:02.447519+00:00",
-    "published_ts": 1797049502.447519,
+    "published": "2026-12-12T10:56:51.062206+00:00",
+    "published_ts": 1797073011.062206,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/keo-energy-eyes-nasdaq-ipo-to-fund-venezuela-oil-revival--bloomberg-93CH-5082841",
-    "category": "Commodities",
+    "link": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
+    "category": "Geopolitics",
     "priority": 1
   },
   {
-    "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-12T04:25:02.447448+00:00",
-    "published_ts": 1797049502.447448,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/gold-reserve-alleges-us-pressure-in-12-billion-suit-over-venezuela-mining-deal-5082981",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+    "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-12T01:42:15+00:00",
-    "published_ts": 1797039735.0,
-    "summary": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
-    "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-    "category": "Markets",
+    "published": "2026-12-12T10:01:37+00:00",
+    "published_ts": 1797069697.0,
+    "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+    "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+    "category": "Geopolitics",
     "priority": 1
   },
   {
-    "title": "Oil Prices Drop to Lowest Level in Months",
+    "title": "Iran War Could Usher in a New Energy World Order",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-11T21:17:50+00:00",
-    "published_ts": 1797023870.0,
-    "summary": "Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.",
-    "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+    "published": "2026-12-12T10:01:04+00:00",
+    "published_ts": 1797069664.0,
+    "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+    "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
     "category": "Commodities",
     "priority": 1
   },
@@ -437,6 +415,28 @@
     "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
     "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
     "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Democrats Eye Ways to Repeal Trump\u2019s Tariffs and Restrict Trade War",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-11T18:29:48+00:00",
+    "published_ts": 1797013788.0,
+    "summary": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.",
+    "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an \u2018Ambush\u2019",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-11T18:14:15+00:00",
+    "published_ts": 1797012855.0,
+    "summary": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
+    "link": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+    "category": "Fed",
     "priority": 1
   }
 ]
