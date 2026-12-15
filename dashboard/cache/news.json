@@ -1,35 +1,24 @@
 [
   {
-    "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+    "title": "Stock Market Today: Oracle Earnings Give Nasdaq a Lift",
     "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-14T21:02:00+00:00",
-    "published_ts": 1797282120.0,
-    "summary": "Treasury yields edged down as persistent inflation raised concerns among investors about the growth impact of anticipated further Federal Reserve interest-rate hikes.",
-    "link": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 5
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-15T09:54:37+00:00",
+    "published_ts": 1797328477.0,
+    "summary": "Wholesale price pressures ease, but investors worry inflation i's still too hot for the Fed's liking",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+    "category": "Economy",
+    "priority": 3
   },
   {
     "title": "U.K. Jobs Market Cools More Than Expected as BOE Mulls Rate Decision",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-15T08:10:00+00:00",
-    "published_ts": 1797322200.0,
+    "published": "2026-12-15T08:50:00+00:00",
+    "published_ts": 1797324600.0,
     "summary": "Unemployment unexpectedly inched higher while wage growth eased, adding to a series of cooler inflation signals the Bank of England will consider in Thursday\u2019s rate decision.",
     "link": "https://www.wsj.com/economy/u-k-unemployment-rises-as-boe-mulls-rate-decision-ad49e1f0?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 3
-  },
-  {
-    "title": "Treasury yields steady as traders brace for wholesale inflation data",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-15T07:26:04+00:00",
-    "published_ts": 1797319564.0,
-    "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-    "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-    "category": "Fixed Income",
     "priority": 3
   },
   {
@@ -99,15 +88,48 @@
     "priority": 3
   },
   {
-    "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+    "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-15T14:48:00+00:00",
+    "published_ts": 1797346080.0,
+    "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence.",
+    "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+    "category": "Commodities",
+    "priority": 2
+  },
+  {
+    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause \u2014 for now",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-09T03:15:59+00:00",
-    "published_ts": 1796786159.0,
-    "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-15T13:43:57+00:00",
+    "published_ts": 1797342237.0,
+    "summary": "Canada\u2019s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.",
+    "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
     "category": "Fed",
-    "priority": 3
+    "priority": 2
+  },
+  {
+    "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-15T12:45:08+00:00",
+    "published_ts": 1797338708.0,
+    "summary": "It marks the Reserve Bank of Australia\u2019s first gold divestment in almost 30 years.",
+    "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+    "category": "Commodities",
+    "priority": 2
+  },
+  {
+    "title": "Corporate power was everywhere at the G-20 summit in Miami. Read more in today\u2019s WSJ Economics newsletter:",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-15T10:47:00+00:00",
+    "published_ts": 1797331620.0,
+    "summary": "Plus, foreign leaders\u2019 plucky statements, potential tariff stability, and JD Vance\u2019s economic vision.",
+    "link": "https://www.wsj.com/economy/at-g-20-its-business-over-diplomacy-088b6aa9?mod=rss_socialeconomyfeed",
+    "category": "Geopolitics",
+    "priority": 2
   },
   {
     "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
@@ -352,91 +374,69 @@
     "priority": 2
   },
   {
-    "title": "European shares fall on fresh AI headwinds from Oracle earnings",
+    "title": "TSX opens muted as gold gains amid mixed U.S. PPI",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-15T08:51:02.677639+00:00",
-    "published_ts": 1797324662.677639,
+    "published": "2026-12-15T15:21:11.367410+00:00",
+    "published_ts": 1797348071.36741,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-15T07:01:00+00:00",
-    "published_ts": 1797318060.0,
-    "summary": "Australia\u2019s central bank received US$4.65 billion from its sale of around 36 metric tons of gold since September.",
-    "link": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a?mod=rss_socialeconomyfeed",
+    "link": "https://www.investing.com/news/stock-market-news/tsx-futures-edge-up-as-gold-firms-ahead-of-us-producer-price-gauge-5087320",
     "category": "Commodities",
     "priority": 1
   },
   {
-    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-15T05:34:32+00:00",
-    "published_ts": 1797312872.0,
-    "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
-    "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-15T05:18:00+00:00",
-    "published_ts": 1797311880.0,
-    "summary": "President Trump and Indian Prime Minister Narendra Modi signed a trade deal under which India plans to buy $500 billion in U.S. goods over five years.",
-    "link": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_socialeconomyfeed",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-15T02:31:28+00:00",
-    "published_ts": 1797301888.0,
-    "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
-    "link": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
+    "title": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
     "source": "MarketWatch",
     "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-15T00:07:00+00:00",
-    "published_ts": 1797293220.0,
-    "summary": "Oracle\u2019s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-    "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-    "category": "Equities",
+    "published": "2026-12-15T14:54:00+00:00",
+    "published_ts": 1797346440.0,
+    "summary": "Tech has made it easy to apply to hundreds of jobs. But it\u2019s a mistake to approach the process as a numbers game, recent hires say. Here\u2019s what they did instead.",
+    "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+    "category": "Economy",
     "priority": 1
   },
   {
-    "title": "Coalition of 24 states seek to halt federal regulator\u2019s prediction market rule",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-15T00:06:26+00:00",
-    "published_ts": 1797293186.0,
-    "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-    "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "title": "The economy isn't doing Main Street many favors",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-14T23:51:05+00:00",
-    "published_ts": 1797292265.0,
-    "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-    "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-    "category": "Equities",
+    "published": "2026-12-15T14:45:59+00:00",
+    "published_ts": 1797345959.0,
+    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-15T14:43:24+00:00",
+    "published_ts": 1797345804.0,
+    "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+    "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-15T14:38:00+00:00",
+    "published_ts": 1797345480.0,
+    "summary": "We know it\u2019s scary, but recent changes to federal loans mean now is the time to check on your repayment plan \u2014 no matter how long it\u2019s been",
+    "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-15T14:20:51+00:00",
+    "published_ts": 1797344451.0,
+    "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "category": "Economy",
     "priority": 1
   }
 ]
