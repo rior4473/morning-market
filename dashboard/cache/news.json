@@ -1,5 +1,38 @@
 [
   {
+    "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-16T09:23:00+00:00",
+    "published_ts": 1797412980.0,
+    "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank\u2019s own members projected two or possibly three more increases next year.",
+    "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-16T07:44:00+00:00",
+    "published_ts": 1797407040.0,
+    "summary": "Indonesia\u2019s central bank delivered its fifth rate hike of the year as pressure from tighter U.S. monetary policy weighs on an already-weak rupiah.",
+    "link": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-16T07:34:44+00:00",
+    "published_ts": 1797406484.0,
+    "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+    "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+    "category": "Fixed Income",
+    "priority": 3
+  },
+  {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -77,6 +110,17 @@
     "priority": 3
   },
   {
+    "title": "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-16T08:21:00+00:00",
+    "published_ts": 1797409260.0,
+    "summary": "The annual rate of inflation was unchanged in November, the latest in a series of indicators to suggest price pressures are weaker than feared as officials at the BOE meet to decide on borrowing costs.",
+    "link": "https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
     "title": "New York Fed\u2019s Williams: Further Tightening Will Likely Be Appropriate Next Year",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -96,17 +140,6 @@
     "summary": "It marks the Reserve Bank of Australia\u2019s first gold divestment in almost 30 years.",
     "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
     "category": "Commodities",
-    "priority": 2
-  },
-  {
-    "title": "Corporate power was everywhere at the G-20 summit in Miami. Read more in today\u2019s WSJ Economics newsletter:",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-15T10:47:00+00:00",
-    "published_ts": 1797331620.0,
-    "summary": "Plus, foreign leaders\u2019 plucky statements, potential tariff stability, and JD Vance\u2019s economic vision.",
-    "link": "https://www.wsj.com/economy/at-g-20-its-business-over-diplomacy-088b6aa9?mod=rss_socialeconomyfeed",
-    "category": "Geopolitics",
     "priority": 2
   },
   {
@@ -297,17 +330,6 @@
     "priority": 2
   },
   {
-    "title": "Home builders are contending with one of their toughest periods in years as high interest rates drive away buyers. So many smaller-scale builders are pivoting to remodel and repair work.",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-11-23T01:00:00+00:00",
-    "published_ts": 1795395600.0,
-    "summary": "With home sales in a rut, more builders feel compelled to take on jobs like replacing windows or adding decks to earn a living.",
-    "link": "https://www.wsj.com/economy/housing/battered-home-builders-turn-to-remodeling-and-repair-work-to-pay-the-bills-247fa315?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 2
-  },
-  {
     "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
     "source": "Federal Reserve",
     "feed": "Federal Reserve",
@@ -341,14 +363,47 @@
     "priority": 2
   },
   {
-    "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+    "title": "Can the world cut its reliance on Hormuz? Goldman sees major pipeline expansion",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-16T05:09:18.913194+00:00",
-    "published_ts": 1797397758.913194,
+    "published": "2026-12-16T09:29:55.382393+00:00",
+    "published_ts": 1797413395.382393,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
-    "category": "Fed",
+    "link": "https://www.investing.com/news/stock-market-news/can-the-world-cut-its-reliance-on-hormuz-goldman-sees-major-pipeline-expansion-5089233",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Sweden\u2019s Riksbank Holds Key Rate, Keeps 2027 Hike in Play",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-16T09:26:00+00:00",
+    "published_ts": 1797413160.0,
+    "summary": "The central bank left its key interest rate unchanged, but kept open the possibility of rate rises in 2027 as the war in the Middle East keeps energy prices high.",
+    "link": "https://www.wsj.com/economy/central-banking/swedens-riksbank-holds-key-rate-keeps-2027-hike-in-play-936c189d?mod=rss_socialeconomyfeed",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Companies Tied to Dodgers Owner Mark Walter Get All-Clear in Federal Criminal Probe",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-16T07:59:00+00:00",
+    "published_ts": 1797407940.0,
+    "summary": "Three insurers and Guggenheim Partners are no longer targets in the investigation, which authorities told the firms is ongoing.",
+    "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-16T07:58:06+00:00",
+    "published_ts": 1797407886.0,
+    "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+    "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "category": "Geopolitics",
     "priority": 1
   },
   {
@@ -382,61 +437,6 @@
     "summary": "Plus, Trump is considering Bill Pulte for U.N. ambassador, and the secret to cheaper business-class flights.",
     "link": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
     "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-15T22:08:00+00:00",
-    "published_ts": 1797372480.0,
-    "summary": "Bank of Canada Gov. Tiff Macklem said November\u2019s consumer-price index report was a welcome development.",
-    "link": "https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Dow Drifts Into Red Amid Inflation Fears",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-15T21:27:00+00:00",
-    "published_ts": 1797370020.0,
-    "summary": "Plus, Oracle\u2019s surge fails to lift tech stocks.",
-    "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-15T20:13:02+00:00",
-    "published_ts": 1797365582.0,
-    "summary": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
-    "link": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "The economy isn't doing Main Street many favors",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-15T17:00:32+00:00",
-    "published_ts": 1797354032.0,
-    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-15T15:45:12+00:00",
-    "published_ts": 1797349512.0,
-    "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-    "category": "Economy",
     "priority": 1
   }
 ]
