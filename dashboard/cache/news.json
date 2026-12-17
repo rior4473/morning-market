@@ -1,27 +1,5 @@
 [
   {
-    "title": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-16T20:24:37.587732+00:00",
-    "published_ts": 1797452677.587732,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/canadian-yields-rise-amid-elevated-fed-rate-hike-odds-move-into-stocks-5090798",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
-    "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-16T09:44:00+00:00",
-    "published_ts": 1797414240.0,
-    "summary": "Indonesia\u2019s central bank delivered its fifth rate hike of the year as pressure from tighter U.S. monetary policy weighs on an already-weak rupiah.",
-    "link": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
     "source": "CNBC",
     "feed": "CNBC \u2014 Finance",
@@ -77,17 +55,6 @@
     "priority": 3
   },
   {
-    "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-09T22:31:06+00:00",
-    "published_ts": 1796855466.0,
-    "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
     "title": "What a Fed rate increase means for credit cards, mortgages and more.",
     "source": "NYT",
     "feed": "NYT \u2014 Economy",
@@ -99,24 +66,35 @@
     "priority": 3
   },
   {
-    "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-16T19:37:50+00:00",
-    "published_ts": 1797449870.0,
-    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "published": "2026-12-17T01:39:29+00:00",
+    "published_ts": 1797471569.0,
+    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
     "category": "Fixed Income",
     "priority": 2
   },
   {
-    "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-16T18:49:00+00:00",
-    "published_ts": 1797446940.0,
-    "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
-    "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+    "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-17T00:01:01+00:00",
+    "published_ts": 1797465661.0,
+    "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-16T22:44:02+00:00",
+    "published_ts": 1797461042.0,
+    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
     "category": "Fixed Income",
     "priority": 2
   },
@@ -140,17 +118,6 @@
     "summary": "Federal Reserve governor Michelle Bowman said the labor market has improved since last year, but inflation remains elevated and more persistent than expected.",
     "link": "https://www.wsj.com/economy/central-banking/feds-bowman-i-am-more-focused-on-upside-risks-to-inflation-4ae085d0?mod=rss_socialeconomyfeed",
     "category": "Fed",
-    "priority": 2
-  },
-  {
-    "title": "Trillion Dollar Companies Will Be Mediocre Investments",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-16T11:13:00+00:00",
-    "published_ts": 1797419580.0,
-    "summary": "Plus, the year\u2019s stock gains evaporate",
-    "link": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
-    "category": "Equities",
     "priority": 2
   },
   {
@@ -363,14 +330,102 @@
     "priority": 2
   },
   {
+    "title": "New Zealand Economy Weaker Than Expected in Third Quarter",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-17T01:19:00+00:00",
+    "published_ts": 1797470340.0,
+    "summary": "The data comes as the country\u2019s central bank is battling elevated inflation amid an uneven economic recovery.",
+    "link": "https://www.wsj.com/economy/new-zealand-economy-weaker-than-expected-in-third-quarter-5801d8ce?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-17T01:16:01+00:00",
+    "published_ts": 1797470161.0,
+    "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+    "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+    "category": "Crypto",
+    "priority": 1
+  },
+  {
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-17T01:14:18+00:00",
+    "published_ts": 1797470058.0,
+    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+    "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-16T22:48:00+00:00",
+    "published_ts": 1797461280.0,
+    "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-16T21:54:00+00:00",
+    "published_ts": 1797458040.0,
+    "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+    "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "JPMorgan Closed Trump\u2019s Accounts Over Jan. 6 Riot, Records Suggest, but Didn\u2019t Break Law",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-16T21:27:10+00:00",
+    "published_ts": 1797456430.0,
+    "summary": "Federal prosecutors released new details of bank\u2019s 2021 decision to shutter Mr. Trump\u2019s accounts, which they say did not break federal law.",
+    "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Tech Stocks Bounce Back",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-16T21:13:00+00:00",
+    "published_ts": 1797455580.0,
+    "summary": "Plus, Micron jumps and the dollar rally rolls on.",
+    "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-16T19:57:02+00:00",
-    "published_ts": 1797451022.0,
+    "published": "2026-12-16T20:56:02+00:00",
+    "published_ts": 1797454562.0,
     "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
     "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
     "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-16T20:46:00+00:00",
+    "published_ts": 1797453960.0,
+    "summary": "Uber envisions the new card would be for members of Uber One and offer rich cashback rewards in the form of Uber Cash.",
+    "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main",
+    "category": "Geopolitics",
     "priority": 1
   },
   {
@@ -381,61 +436,6 @@
     "published_ts": 1797450034.0,
     "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang\u2019s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
     "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-16T18:35:10+00:00",
-    "published_ts": 1797446110.0,
-    "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-    "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-16T18:14:00+00:00",
-    "published_ts": 1797444840.0,
-    "summary": "We know it\u2019s scary, but recent changes to federal loans mean now is the time to check on your repayment plan \u2014 no matter how long it\u2019s been",
-    "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "How AI helped us plan a trip to Italy on our Social Security budget \u2014 and save hundreds of dollars",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-16T18:04:00+00:00",
-    "published_ts": 1797444240.0,
-    "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
-    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "The Dollar Is On an AI-Fueled Bull Run",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-16T17:55:00+00:00",
-    "published_ts": 1797443700.0,
-    "summary": "The U.S. currency is at its highest level in almost two years. Call it the \u2018\u201dchipdollar.\u201d",
-    "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Software stocks could stage a comeback next year \u2014 and these 6 were just named top picks",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-16T17:35:00+00:00",
-    "published_ts": 1797442500.0,
-    "summary": "Oracle, Snowflake and Twilio are among the software companies that don\u2019t get enough credit from investors, according to Mizuho analysts.",
-    "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
     "category": "Geopolitics",
     "priority": 1
   }
