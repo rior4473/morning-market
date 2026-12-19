@@ -2,7 +2,7 @@
   {
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-12-18T19:54:20+00:00",
     "published_ts": 1797623660.0,
     "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
@@ -66,6 +66,39 @@
     "priority": 3
   },
   {
+    "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-19T14:00:00+00:00",
+    "published_ts": 1797688800.0,
+    "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+    "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-19T13:31:00+00:00",
+    "published_ts": 1797687060.0,
+    "summary": "Credit spreads aren\u2019t nearly as tight as they need to be \u2014 and that\u2019s bad news for the S&amp;P 500",
+    "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
+    "title": "Wall Street\u2019s new \u2018chipdollar\u2019 theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-19T13:20:00+00:00",
+    "published_ts": 1797686400.0,
+    "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+    "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+    "category": "Commodities",
+    "priority": 2
+  },
+  {
     "title": "President Trump said that he would \u201clike to\u201d fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -79,7 +112,7 @@
   {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Finance",
     "published": "2026-12-18T17:11:02+00:00",
     "published_ts": 1797613862.0,
     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
@@ -275,36 +308,47 @@
     "priority": 2
   },
   {
-    "title": "US agrees to extend Trump tariff refunds for smaller importers",
+    "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-19T00:12:39.335690+00:00",
-    "published_ts": 1797639159.33569,
+    "published": "2026-12-19T16:00:34.807228+00:00",
+    "published_ts": 1797696034.807228,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-18T22:01:00+00:00",
-    "published_ts": 1797631260.0,
-    "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
-    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+    "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
     "category": "Equities",
     "priority": 1
   },
   {
-    "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+    "title": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-19T15:30:01+00:00",
+    "published_ts": 1797694201.0,
+    "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+    "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Two Years After Brian Thompson\u2019s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-18T21:26:27+00:00",
-    "published_ts": 1797629187.0,
-    "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates \u2014 and investor worries about A.I. \u2014 could derail a rally.",
-    "link": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-    "category": "Geopolitics",
+    "published": "2026-12-19T14:45:52+00:00",
+    "published_ts": 1797691552.0,
+    "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-19T12:00:01+00:00",
+    "published_ts": 1797681601.0,
+    "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+    "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+    "category": "Markets",
     "priority": 1
   },
   {
@@ -316,39 +360,6 @@
     "summary": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.",
     "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
     "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-18T19:58:58+00:00",
-    "published_ts": 1797623938.0,
-    "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-    "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-    "category": "Crypto",
-    "priority": 1
-  },
-  {
-    "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-18T18:24:00+00:00",
-    "published_ts": 1797618240.0,
-    "summary": "We know it\u2019s scary, but recent changes to federal loans mean now is the time to check on your repayment plan \u2014 no matter how long it\u2019s been",
-    "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Two Years After Brian Thompson\u2019s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-18T18:13:57+00:00",
-    "published_ts": 1797617637.0,
-    "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-    "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-    "category": "Economy",
     "priority": 1
   },
   {
@@ -371,28 +382,6 @@
     "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
     "link": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
     "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Five Stunning Prices Approved by Medical Arbitrators",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-18T15:38:30+00:00",
-    "published_ts": 1797608310.0,
-    "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
-    "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-18T10:00:50+00:00",
-    "published_ts": 1797588050.0,
-    "summary": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
-    "link": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
-    "category": "Markets",
     "priority": 1
   },
   {
@@ -437,6 +426,17 @@
     "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
     "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
     "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-16T10:30:00+00:00",
+    "published_ts": 1797417000.0,
+    "summary": "The unified spirit that drove the first Group of 20 summit in 2008 has since disintegrated.",
+    "link": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b?mod=rss_socialeconomyfeed",
+    "category": "Economy",
     "priority": 1
   }
 ]
