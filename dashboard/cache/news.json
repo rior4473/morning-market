@@ -1,12 +1,12 @@
 [
   {
-    "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-21T21:07:17+00:00",
-    "published_ts": 1797887237.0,
-    "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "published": "2026-12-22T17:44:30+00:00",
+    "published_ts": 1797961470.0,
+    "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
     "category": "Fixed Income",
     "priority": 3
   },
@@ -44,17 +44,6 @@
     "priority": 3
   },
   {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-10T22:57:36+00:00",
-    "published_ts": 1796943456.0,
-    "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-    "category": "Economy",
-    "priority": 3
-  },
-  {
     "title": "Do High Interest Rates Actually Bring Down Prices?",
     "source": "NYT",
     "feed": "NYT \u2014 Economy",
@@ -66,6 +55,39 @@
     "priority": 3
   },
   {
+    "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-22T17:02:55+00:00",
+    "published_ts": 1797958975.0,
+    "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+    "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
+    "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-22T12:36:42+00:00",
+    "published_ts": 1797943002.0,
+    "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
+    "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-22T02:48:32+00:00",
+    "published_ts": 1797907712.0,
+    "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
     "title": "The Mighty Dollar Will Dent Corporate Profits",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
@@ -74,28 +96,6 @@
     "summary": "Plus, Santa came early for stocks",
     "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
     "category": "Equities",
-    "priority": 2
-  },
-  {
-    "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-21T10:30:00+00:00",
-    "published_ts": 1797849000.0,
-    "summary": "Elevated yield premiums on bonds are reflecting the risk that an investment boom is turning into a bust.",
-    "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
-    "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "President Trump said that he would \u201clike to\u201d fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-18T22:46:00+00:00",
-    "published_ts": 1797633960.0,
-    "summary": "The president said the Fed governor is \u201cincompetent\u201d and the central bank \u201cought to lower the interest rates.\u201d",
-    "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed",
-    "category": "Fed",
     "priority": 2
   },
   {
@@ -275,6 +275,105 @@
     "priority": 2
   },
   {
+    "title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-22T18:05:11.559852+00:00",
+    "published_ts": 1797962711.559852,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-advance-as-global-rally-outweighs-slower-gdp-growth-5099665",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-22T18:05:11.559751+00:00",
+    "published_ts": 1797962711.559751,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-top-branded-consumer-goods-picks-for-2027-5100728",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-22T18:02:07+00:00",
+    "published_ts": 1797962527.0,
+    "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.",
+    "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-22T17:52:32+00:00",
+    "published_ts": 1797961952.0,
+    "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+    "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "30-year-old helped grow his father\u2019s Mexican ice pop company into a $2 million-a-year business",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-22T16:54:39+00:00",
+    "published_ts": 1797958479.0,
+    "summary": "Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.",
+    "link": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-22T16:10:00+00:00",
+    "published_ts": 1797955800.0,
+    "summary": "Americans\u2019 financial lives are quickly getting tied to AI\u2019s future \u2014 and all the challenges and opportunities of the technology.",
+    "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-22T11:35:00+00:00",
+    "published_ts": 1797939300.0,
+    "summary": "Plus, Anthropic sold some expensive stock",
+    "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "An End to Housing as an Economic Engine",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-22T10:55:00+00:00",
+    "published_ts": 1797936900.0,
+    "summary": "Plus, resilient trade, markets think inflation will fall, and the price of student walkouts",
+    "link": "https://www.wsj.com/economy/an-end-to-housing-as-an-economic-engine-34da5feb?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Finance",
+    "published": "2026-12-22T05:53:00+00:00",
+    "published_ts": 1797918780.0,
+    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
     "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -283,17 +382,6 @@
     "summary": "The government cited strong semiconductor exports, investment in artificial intelligence and the AI boom\u2019s growing benefits for the broader economy.",
     "link": "https://www.wsj.com/economy/south-korea-raises-growth-inflation-forecasts-for-2026-2027-e711cf84?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-22T01:14:14+00:00",
-    "published_ts": 1797902054.0,
-    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "category": "Geopolitics",
     "priority": 1
   },
   {
@@ -308,17 +396,6 @@
     "priority": 1
   },
   {
-    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-21T19:52:12+00:00",
-    "published_ts": 1797882732.0,
-    "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company\u2019s Jan. 22 earnings release.",
-    "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
     "title": "Eurozone Consumer Mood Brightens Slightly",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -330,17 +407,6 @@
     "priority": 1
   },
   {
-    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-21T15:09:00+00:00",
-    "published_ts": 1797865740.0,
-    "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-    "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
     "title": "Daily Briefing: Wall Street\u2019s Appetite for Life Insurers in Question After Failed Deal",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
@@ -349,28 +415,6 @@
     "summary": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
     "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
     "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-21T10:01:46+00:00",
-    "published_ts": 1797847306.0,
-    "summary": "A reader is frustrated by a workplace party dress code.",
-    "link": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-20T12:13:04+00:00",
-    "published_ts": 1797768784.0,
-    "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-    "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-    "category": "Economy",
     "priority": 1
   },
   {
@@ -393,50 +437,6 @@
     "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
     "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
     "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-12-17T16:00:00+00:00",
-    "published_ts": 1797523200.0,
-    "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-12-17T16:00:00+00:00",
-    "published_ts": 1797523200.0,
-    "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-17T03:52:12+00:00",
-    "published_ts": 1797479532.0,
-    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-16T10:30:00+00:00",
-    "published_ts": 1797417000.0,
-    "summary": "The unified spirit that drove the first Group of 20 summit in 2008 has since disintegrated.",
-    "link": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 1
   }
 ]
