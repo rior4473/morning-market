@@ -3,8 +3,8 @@
     "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-21T19:17:13+00:00",
-    "published_ts": 1797880633.0,
+    "published": "2026-12-21T21:07:17+00:00",
+    "published_ts": 1797887237.0,
     "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
     "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
     "category": "Fixed Income",
@@ -44,17 +44,6 @@
     "priority": 3
   },
   {
-    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-15T20:34:26+00:00",
-    "published_ts": 1797366866.0,
-    "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -75,17 +64,6 @@
     "link": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
     "category": "Fed",
     "priority": 3
-  },
-  {
-    "title": "Canadian yields climb amid move to equities from bonds as 2026 winds down",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-21T20:24:18.823254+00:00",
-    "published_ts": 1797884658.823254,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776",
-    "category": "Fixed Income",
-    "priority": 2
   },
   {
     "title": "The Mighty Dollar Will Dent Corporate Profits",
@@ -297,6 +275,39 @@
     "priority": 2
   },
   {
+    "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-22T02:04:00+00:00",
+    "published_ts": 1797905040.0,
+    "summary": "The government cited strong semiconductor exports, investment in artificial intelligence and the AI boom\u2019s growing benefits for the broader economy.",
+    "link": "https://www.wsj.com/economy/south-korea-raises-growth-inflation-forecasts-for-2026-2027-e711cf84?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-22T01:14:14+00:00",
+    "published_ts": 1797902054.0,
+    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin\u2026",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-21T21:00:00+00:00",
+    "published_ts": 1797886800.0,
+    "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
     "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -305,17 +316,6 @@
     "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company\u2019s Jan. 22 earnings release.",
     "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
     "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-21T18:27:13+00:00",
-    "published_ts": 1797877633.0,
-    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
-    "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-    "category": "Commodities",
     "priority": 1
   },
   {
