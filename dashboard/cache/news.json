@@ -1,16 +1,5 @@
 [
   {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-22T17:44:30+00:00",
-    "published_ts": 1797961470.0,
-    "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-    "category": "Fixed Income",
-    "priority": 3
-  },
-  {
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "source": "CNBC",
     "feed": "CNBC \u2014 Finance",
@@ -58,8 +47,8 @@
     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-22T17:02:55+00:00",
-    "published_ts": 1797958975.0,
+    "published": "2026-12-22T18:18:48+00:00",
+    "published_ts": 1797963528.0,
     "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
     "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
     "category": "Fixed Income",
@@ -79,23 +68,12 @@
   {
     "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
+    "feed": "CNBC \u2014 Top News",
     "published": "2026-12-22T02:48:32+00:00",
     "published_ts": 1797907712.0,
     "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
     "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
     "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "The Mighty Dollar Will Dent Corporate Profits",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-21T11:41:00+00:00",
-    "published_ts": 1797853260.0,
-    "summary": "Plus, Santa came early for stocks",
-    "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
-    "category": "Equities",
     "priority": 2
   },
   {
@@ -275,72 +253,6 @@
     "priority": 2
   },
   {
-    "title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-22T18:05:11.559852+00:00",
-    "published_ts": 1797962711.559852,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-advance-as-global-rally-outweighs-slower-gdp-growth-5099665",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Goldman Sachs\u2019 Top Branded Consumer Goods Picks for 2027",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-22T18:05:11.559751+00:00",
-    "published_ts": 1797962711.559751,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-top-branded-consumer-goods-picks-for-2027-5100728",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-22T18:02:07+00:00",
-    "published_ts": 1797962527.0,
-    "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.",
-    "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-22T17:52:32+00:00",
-    "published_ts": 1797961952.0,
-    "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-    "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "30-year-old helped grow his father\u2019s Mexican ice pop company into a $2 million-a-year business",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-22T16:54:39+00:00",
-    "published_ts": 1797958479.0,
-    "summary": "Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.",
-    "link": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-22T16:10:00+00:00",
-    "published_ts": 1797955800.0,
-    "summary": "Americans\u2019 financial lives are quickly getting tied to AI\u2019s future \u2014 and all the challenges and opportunities of the technology.",
-    "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
     "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
@@ -365,7 +277,7 @@
   {
     "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
+    "feed": "CNBC \u2014 Top News",
     "published": "2026-12-22T05:53:00+00:00",
     "published_ts": 1797918780.0,
     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
@@ -437,6 +349,94 @@
     "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
     "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
     "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-17T16:00:00+00:00",
+    "published_ts": 1797523200.0,
+    "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-17T16:00:00+00:00",
+    "published_ts": 1797523200.0,
+    "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-17T03:52:12+00:00",
+    "published_ts": 1797479532.0,
+    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-16T10:30:00+00:00",
+    "published_ts": 1797417000.0,
+    "summary": "The unified spirit that drove the first Group of 20 summit in 2008 has since disintegrated.",
+    "link": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "The economy isn't doing Main Street many favors",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-15T17:00:32+00:00",
+    "published_ts": 1797354032.0,
+    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-15T15:45:12+00:00",
+    "published_ts": 1797349512.0,
+    "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Canada Housing Starts Rise in November but Trend Remains Flat",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-15T14:11:00+00:00",
+    "published_ts": 1797343860.0,
+    "summary": "Housing starts across Canada came in at a seasonally adjusted annualized rate in November of 258,438 units, a 6.2% rise from the month before.",
+    "link": "https://www.wsj.com/economy/housing/canada-housing-starts-rise-in-november-but-trend-remains-flat-38c1b66a?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-11T16:00:00+00:00",
+    "published_ts": 1797004800.0,
+    "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "category": "Fed",
     "priority": 1
   }
 ]
