@@ -2,7 +2,7 @@
   {
     "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Economy",
     "published": "2026-12-23T15:16:06+00:00",
     "published_ts": 1798038966.0,
     "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
@@ -77,13 +77,35 @@
     "priority": 3
   },
   {
+    "title": "Chip Stocks Swing On Trump Question",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-23T21:26:00+00:00",
+    "published_ts": 1798061160.0,
+    "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+    "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+    "category": "Fixed Income",
+    "priority": 2
+  },
+  {
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-23T17:48:13+00:00",
-    "published_ts": 1798048093.0,
+    "published": "2026-12-23T21:02:02+00:00",
+    "published_ts": 1798059722.0,
     "summary": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-23T20:34:12+00:00",
+    "published_ts": 1798058052.0,
+    "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
     "category": "Fed",
     "priority": 2
   },
@@ -99,18 +121,7 @@
     "priority": 2
   },
   {
-    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-23T15:19:03+00:00",
-    "published_ts": 1798039143.0,
-    "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
-    "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+    "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
     "published": "2026-12-23T09:52:56+00:00",
@@ -123,23 +134,12 @@
   {
     "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
+    "feed": "CNBC \u2014 Top News",
     "published": "2026-12-23T05:07:39+00:00",
     "published_ts": 1798002459.0,
     "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-    "category": "Economy",
-    "priority": 2
-  },
-  {
-    "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-22T12:36:42+00:00",
-    "published_ts": 1797943002.0,
-    "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
-    "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
-    "category": "Economy",
+    "category": "Markets",
     "priority": 2
   },
   {
@@ -319,36 +319,25 @@
     "priority": 2
   },
   {
-    "title": "European stocks rise as oil price slide lifts travel stocks",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-23T18:01:08.347228+00:00",
-    "published_ts": 1798048868.347228,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/european-stocks-inch-higher-as-oil-price-slide-lifts-travel-stocks-5102062",
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-24T00:27:47+00:00",
+    "published_ts": 1798072067.0,
+    "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
     "category": "Commodities",
     "priority": 1
   },
   {
-    "title": "Wall Street rises as strong consumer spending offsets hotter inflation fears",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-23T18:01:08.347148+00:00",
-    "published_ts": 1798048868.347148,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+    "title": "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-23T18:52:00+00:00",
+    "published_ts": 1798051920.0,
+    "summary": "Bank of Canada officials agreed this month to raise its policy rate due to a stronger-than-anticipated economic performance and concerns about companies boosting prices to recoup higher costs.",
+    "link": "https://www.wsj.com/economy/central-banking/bank-of-canada-officials-opted-for-rate-boost-over-hold-minutes-say-0cf73c18?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-23T16:55:00+00:00",
-    "published_ts": 1798044900.0,
-    "summary": "\u201cPrepay\u201d energy municipal bonds are a new frontier for AI funding.",
-    "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-    "category": "Fixed Income",
     "priority": 1
   },
   {
@@ -360,17 +349,6 @@
     "summary": "Gross domestic product rose 0.2 % from the month before in October, recouping some of the 0.3% contraction a month prior, Statistics Canada said. The agency\u2019s advance data indicates output edged down 0.1% in November.",
     "link": "https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-23T16:00:00+00:00",
-    "published_ts": 1798041600.0,
-    "summary": "Americans\u2019 financial lives are quickly getting tied to AI\u2019s future \u2014 and all the challenges and opportunities of the technology.",
-    "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-    "category": "Markets",
     "priority": 1
   },
   {
@@ -437,6 +415,28 @@
     "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
     "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
     "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-17T16:00:00+00:00",
+    "published_ts": 1797523200.0,
+    "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-17T16:00:00+00:00",
+    "published_ts": 1797523200.0,
+    "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "category": "Fed",
     "priority": 1
   }
 ]

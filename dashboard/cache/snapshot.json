@@ -1,110 +1,110 @@
 {
-  "generated_at": "2026-12-23T18:01:08.349868+00:00",
+  "generated_at": "2026-12-24T01:14:20.629398+00:00",
   "sections": {
     "yields": {
       "rows": [
         {
           "maturity": "1M",
-          "latest": 4.34,
-          "previous": 4.31,
-          "change": 0.03000000000000025,
-          "ytd_change": 0.5999999999999996,
-          "as_of": "2026-12-22",
+          "latest": 4.35,
+          "previous": 4.34,
+          "change": 0.009999999999999787,
+          "ytd_change": 0.6099999999999994,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "3M",
-          "latest": 4.45,
+          "latest": 4.46,
           "previous": 4.45,
-          "change": 0.0,
-          "ytd_change": 0.7800000000000002,
-          "as_of": "2026-12-22",
+          "change": 0.009999999999999787,
+          "ytd_change": 0.79,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "6M",
-          "latest": 4.65,
+          "latest": 4.66,
           "previous": 4.65,
-          "change": 0.0,
-          "ytd_change": 1.0600000000000005,
-          "as_of": "2026-12-22",
+          "change": 0.009999999999999787,
+          "ytd_change": 1.0700000000000003,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "1Y",
-          "latest": 4.74,
-          "previous": 4.76,
-          "change": -0.019999999999999574,
-          "ytd_change": 1.2600000000000002,
-          "as_of": "2026-12-22",
+          "latest": 4.75,
+          "previous": 4.74,
+          "change": 0.009999999999999787,
+          "ytd_change": 1.27,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "2Y",
-          "latest": 4.85,
-          "previous": 4.86,
-          "change": -0.010000000000000675,
-          "ytd_change": 1.3799999999999994,
-          "as_of": "2026-12-22",
+          "latest": 4.86,
+          "previous": 4.85,
+          "change": 0.010000000000000675,
+          "ytd_change": 1.3900000000000001,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "3Y",
-          "latest": 4.85,
-          "previous": 4.86,
-          "change": -0.010000000000000675,
-          "ytd_change": 1.2999999999999998,
-          "as_of": "2026-12-22",
+          "latest": 4.86,
+          "previous": 4.85,
+          "change": 0.010000000000000675,
+          "ytd_change": 1.3100000000000005,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "5Y",
-          "latest": 4.86,
+          "latest": 4.87,
           "previous": 4.86,
-          "change": 0.0,
-          "ytd_change": 1.1300000000000003,
-          "as_of": "2026-12-22",
+          "change": 0.009999999999999787,
+          "ytd_change": 1.1400000000000001,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "7Y",
-          "latest": 4.92,
-          "previous": 4.93,
-          "change": -0.009999999999999787,
-          "ytd_change": 0.98,
-          "as_of": "2026-12-22",
+          "latest": 4.93,
+          "previous": 4.92,
+          "change": 0.009999999999999787,
+          "ytd_change": 0.9899999999999998,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "10Y",
-          "latest": 5.02,
+          "latest": 5.03,
           "previous": 5.02,
-          "change": 0.0,
-          "ytd_change": 0.8399999999999999,
-          "as_of": "2026-12-22",
+          "change": 0.010000000000000675,
+          "ytd_change": 0.8500000000000005,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "20Y",
-          "latest": 5.44,
+          "latest": 5.45,
           "previous": 5.44,
-          "change": 0.0,
-          "ytd_change": 0.6500000000000004,
-          "as_of": "2026-12-22",
+          "change": 0.009999999999999787,
+          "ytd_change": 0.6600000000000001,
+          "as_of": "2026-12-23",
           "stale": false
         },
         {
           "maturity": "30Y",
-          "latest": 5.41,
+          "latest": 5.42,
           "previous": 5.41,
-          "change": 0.0,
-          "ytd_change": 0.5700000000000003,
-          "as_of": "2026-12-22",
+          "change": 0.009999999999999787,
+          "ytd_change": 0.5800000000000001,
+          "as_of": "2026-12-23",
           "stale": false
         }
       ],
       "source": "U.S. Treasury (Daily Par Yields)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "key_rates": {
       "rows": [
@@ -169,8 +169,8 @@
           "change": 0.0,
           "pct_change": 0.0,
           "ytd_change": 0.5000000000000004,
-          "ytd_avg": 3.728431372549019,
-          "as_of": "2026-12-23",
+          "ytd_avg": 3.734254143646408,
+          "as_of": "2026-12-28",
           "stale": false
         },
         {
@@ -191,12 +191,12 @@
           "series_id": "DGS3MO",
           "source": "U.S. Treasury via FRED",
           "latest": 4.45,
-          "previous": 4.42,
-          "change": 0.03000000000000025,
-          "pct_change": 0.6787330316742138,
+          "previous": 4.45,
+          "change": 0.0,
+          "pct_change": 0.0,
           "ytd_change": 0.7800000000000002,
-          "ytd_avg": 3.9038683127572016,
-          "as_of": "2026-12-21",
+          "ytd_avg": 3.906106557377049,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
@@ -204,25 +204,25 @@
           "series_id": "DGS6MO",
           "source": "U.S. Treasury via FRED",
           "latest": 4.65,
-          "previous": 4.61,
-          "change": 0.040000000000000036,
-          "pct_change": 0.8676789587852501,
+          "previous": 4.65,
+          "change": 0.0,
+          "pct_change": 0.0,
           "ytd_change": 1.0600000000000005,
-          "ytd_avg": 3.957818930041152,
-          "as_of": "2026-12-21",
+          "ytd_avg": 3.9606557377049176,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "rate": "1Y T-Bill",
           "series_id": "DGS1",
           "source": "U.S. Treasury via FRED",
-          "latest": 4.76,
-          "previous": 4.74,
-          "change": 0.019999999999999574,
-          "pct_change": 0.42194092827003316,
-          "ytd_change": 1.2799999999999998,
-          "ytd_avg": 3.999053497942387,
-          "as_of": "2026-12-21",
+          "latest": 4.74,
+          "previous": 4.76,
+          "change": -0.019999999999999574,
+          "pct_change": -0.4201680672268818,
+          "ytd_change": 1.2600000000000002,
+          "ytd_avg": 4.002090163934426,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
@@ -240,7 +240,7 @@
         }
       ],
       "source": "FRED",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "credit": {
       "rows": [
@@ -285,178 +285,178 @@
         }
       ],
       "source": "ICE BofA / Moody's via FRED",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "spreads": {
       "rows": [
         {
           "spread": "10Y - 2Y",
           "latest_bps": 16.999999999999993,
-          "previous_bps": 15.999999999999925,
-          "change_bps": 1.0000000000000675,
+          "previous_bps": 16.999999999999993,
+          "change_bps": 0.0,
           "stale": false
         },
         {
           "spread": "10Y - 3M",
-          "latest_bps": 56.99999999999994,
+          "latest_bps": 57.00000000000003,
           "previous_bps": 56.99999999999994,
-          "change_bps": 0.0,
+          "change_bps": 8.526512829121202e-14,
           "stale": false
         },
         {
           "spread": "30Y - 10Y",
-          "latest_bps": 39.00000000000006,
+          "latest_bps": 38.99999999999997,
           "previous_bps": 39.00000000000006,
-          "change_bps": 0.0,
+          "change_bps": -8.526512829121202e-14,
           "stale": false
         },
         {
           "spread": "5Y - 2Y",
-          "latest_bps": 1.0000000000000675,
-          "previous_bps": 0.0,
-          "change_bps": 1.0000000000000675,
+          "latest_bps": 0.9999999999999787,
+          "previous_bps": 1.0000000000000675,
+          "change_bps": -8.881784197001252e-14,
           "stale": false
         },
         {
           "spread": "10Y - 5Y",
-          "latest_bps": 15.999999999999925,
+          "latest_bps": 16.000000000000014,
           "previous_bps": 15.999999999999925,
-          "change_bps": 0.0,
+          "change_bps": 8.881784197001252e-14,
           "stale": false
         },
         {
           "spread": "2Y - Fed Funds",
-          "latest_bps": 71.0,
-          "previous_bps": 72.00000000000006,
-          "change_bps": -1.0000000000000568,
+          "latest_bps": 72.00000000000006,
+          "previous_bps": 71.0,
+          "change_bps": 1.0000000000000568,
           "stale": false
         },
         {
           "spread": "10Y - Fed Funds",
-          "latest_bps": 87.99999999999999,
+          "latest_bps": 89.00000000000006,
           "previous_bps": 87.99999999999999,
-          "change_bps": 0.0,
+          "change_bps": 1.000000000000071,
           "stale": false
         }
       ],
       "source": "U.S. Treasury (+ EFFR via FRED)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "curve": {
       "points": [
         {
           "maturity": "1M",
           "years": 0.08333333333333333,
-          "yield": 4.34,
-          "as_of": "2026-12-22"
+          "yield": 4.35,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "3M",
           "years": 0.25,
-          "yield": 4.45,
-          "as_of": "2026-12-22"
+          "yield": 4.46,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "6M",
           "years": 0.5,
-          "yield": 4.65,
-          "as_of": "2026-12-22"
+          "yield": 4.66,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "1Y",
           "years": 1,
-          "yield": 4.74,
-          "as_of": "2026-12-22"
+          "yield": 4.75,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "2Y",
           "years": 2,
-          "yield": 4.85,
-          "as_of": "2026-12-22"
+          "yield": 4.86,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "3Y",
           "years": 3,
-          "yield": 4.85,
-          "as_of": "2026-12-22"
+          "yield": 4.86,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "5Y",
           "years": 5,
-          "yield": 4.86,
-          "as_of": "2026-12-22"
+          "yield": 4.87,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "7Y",
           "years": 7,
-          "yield": 4.92,
-          "as_of": "2026-12-22"
+          "yield": 4.93,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "10Y",
           "years": 10,
-          "yield": 5.02,
-          "as_of": "2026-12-22"
+          "yield": 5.03,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "20Y",
           "years": 20,
-          "yield": 5.44,
-          "as_of": "2026-12-22"
+          "yield": 5.45,
+          "as_of": "2026-12-23"
         },
         {
           "maturity": "30Y",
           "years": 30,
-          "yield": 5.41,
-          "as_of": "2026-12-22"
+          "yield": 5.42,
+          "as_of": "2026-12-23"
         }
       ],
       "comparison": {
         "1d": {
-          "1M": 4.34,
-          "3M": 4.45,
-          "6M": 4.65,
-          "1Y": 4.74,
-          "2Y": 4.85,
-          "3Y": 4.85,
-          "5Y": 4.86,
-          "7Y": 4.92,
-          "10Y": 5.02,
-          "20Y": 5.44,
-          "30Y": 5.41
+          "1M": 4.35,
+          "3M": 4.46,
+          "6M": 4.66,
+          "1Y": 4.75,
+          "2Y": 4.86,
+          "3Y": 4.86,
+          "5Y": 4.87,
+          "7Y": 4.93,
+          "10Y": 5.03,
+          "20Y": 5.45,
+          "30Y": 5.42
         },
         "1m": {
-          "1M": 4.2,
-          "3M": 4.37,
-          "6M": 4.45,
-          "1Y": 4.57,
+          "1M": 4.21,
+          "3M": 4.36,
+          "6M": 4.46,
+          "1Y": 4.59,
           "2Y": 4.63,
-          "3Y": 4.69,
-          "5Y": 4.74,
-          "7Y": 4.81,
-          "10Y": 4.92,
+          "3Y": 4.67,
+          "5Y": 4.69,
+          "7Y": 4.79,
+          "10Y": 4.91,
           "20Y": 5.33,
-          "30Y": 5.29
+          "30Y": 5.3
         },
         "1y": {
-          "1M": 3.71,
-          "3M": 3.65,
+          "1M": 3.72,
+          "3M": 3.69,
           "6M": 3.59,
-          "1Y": 3.52,
-          "2Y": 3.48,
-          "3Y": 3.58,
-          "5Y": 3.72,
-          "7Y": 3.94,
-          "10Y": 4.18,
-          "20Y": 4.78,
-          "30Y": 4.83
+          "1Y": 3.5,
+          "2Y": 3.47,
+          "3Y": 3.56,
+          "5Y": 3.7,
+          "7Y": 3.91,
+          "10Y": 4.15,
+          "20Y": 4.75,
+          "30Y": 4.79
         }
       },
       "shape": "Flat",
       "spread_10y_2y": 0.16999999999999993,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "U.S. Treasury (Daily Par Yields)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "macro": {
       "rows": [
@@ -506,284 +506,284 @@
         }
       ],
       "source": "FRED (BLS/BEA)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "jpm_focus": {
       "rows": [
         {
           "asset": "JPM",
           "ticker": "JPM",
-          "latest": 308.7799987792969,
+          "latest": 307.5,
           "previous": 305.92999267578125,
-          "change": 2.850006103515625,
-          "pct_change": 0.931587674221928,
-          "ytd_pct": -5.130887195322338,
-          "as_of": "2026-12-23",
+          "change": 1.57000732421875,
+          "pct_change": 0.5131916980374702,
+          "ytd_pct": -5.524152138204082,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "JEPI",
           "ticker": "JEPI",
-          "latest": 56.64400100708008,
+          "latest": 56.43000030517578,
           "previous": 56.40999984741211,
-          "change": 0.23400115966796875,
-          "pct_change": 0.4148221242704079,
-          "ytd_pct": -1.1793417504242951,
-          "as_of": "2026-12-23",
+          "change": 0.020000457763671875,
+          "pct_change": 0.035455518202043436,
+          "ytd_pct": -1.5526856147712107,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "JEPQ",
           "ticker": "JEPQ",
-          "latest": 55.21500015258789,
+          "latest": 54.91999816894531,
           "previous": 55.29999923706055,
-          "change": -0.08499908447265625,
-          "pct_change": -0.15370539899698984,
-          "ytd_pct": -4.94921671965587,
-          "as_of": "2026-12-23",
+          "change": -0.3800010681152344,
+          "pct_change": -0.6871628812981394,
+          "ytd_pct": -5.4570528065343025,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "JPST",
           "ticker": "JPST",
-          "latest": 50.31399917602539,
+          "latest": 50.31999969482422,
           "previous": 50.29999923706055,
-          "change": 0.01399993896484375,
-          "pct_change": 0.027832881067975705,
-          "ytd_pct": -0.6045036790125857,
-          "as_of": "2026-12-23",
+          "change": 0.020000457763671875,
+          "pct_change": 0.039762342081579465,
+          "ytd_pct": -0.5926496313526824,
+          "as_of": "2026-12-22",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "volatility_futures": {
       "rows": [
         {
           "asset": "VIX",
           "ticker": "^VIX",
-          "latest": 16.110000610351562,
-          "previous": 17.0,
-          "change": -0.8899993896484375,
-          "pct_change": -5.23529052734375,
-          "ytd_pct": 11.0268804702357,
+          "latest": 15.680000305175781,
+          "previous": 17.350000381469727,
+          "change": -1.6700000762939453,
+          "pct_change": -9.625360458651926,
+          "ytd_pct": 8.063404947196942,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "S&P 500 Futures",
           "ticker": "ES=F",
-          "latest": 7415.25,
+          "latest": 7442.5,
           "previous": 7383.5,
-          "change": 31.75,
-          "pct_change": 0.430012866526715,
-          "ytd_pct": 7.459604376494457,
+          "change": 59.0,
+          "pct_change": 0.7990790275614547,
+          "ytd_pct": 7.8545032968625454,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Nasdaq 100 Futures",
           "ticker": "NQ=F",
-          "latest": 28013.25,
+          "latest": 28078.75,
           "previous": 27814.5,
-          "change": 198.75,
-          "pct_change": 0.714555357816966,
-          "ytd_pct": 10.352468461015746,
+          "change": 264.25,
+          "pct_change": 0.9500440417767712,
+          "ytd_pct": 10.61049231344974,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Dow Futures",
           "ticker": "YM=F",
-          "latest": 50340.0,
+          "latest": 50572.0,
           "previous": 50174.0,
-          "change": 166.0,
-          "pct_change": 0.33084864670945113,
-          "ytd_pct": 3.5461576435741318,
+          "change": 398.0,
+          "pct_change": 0.793239526447961,
+          "ytd_pct": 4.023366792825407,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Russell 2000 Futures",
           "ticker": "RTY=F",
-          "latest": 2699.300048828125,
+          "latest": 2712.800048828125,
           "previous": 2696.800048828125,
-          "change": 2.5,
-          "pct_change": 0.09270246049892936,
-          "ytd_pct": 7.0089216582011895,
+          "change": 16.0,
+          "pct_change": 0.5932957471931478,
+          "ytd_pct": 7.544105008052528,
           "as_of": "2026-12-23",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "fixed_income": {
       "rows": [
         {
           "asset": "U.S. Agg Bond (AGG)",
           "ticker": "AGG",
-          "latest": 95.30999755859375,
+          "latest": 95.33000183105469,
           "previous": 95.33000183105469,
-          "change": -0.0200042724609375,
-          "pct_change": -0.020984235892903248,
-          "ytd_pct": -4.546821216731427,
-          "as_of": "2026-12-23",
+          "change": 0.0,
+          "pct_change": 0.0,
+          "ytd_pct": -4.52678689247841,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "IG Corporate (LQD)",
           "ticker": "LQD",
-          "latest": 102.86499786376953,
+          "latest": 102.91999816894531,
           "previous": 102.97000122070312,
-          "change": -0.10500335693359375,
-          "pct_change": -0.10197470689403255,
-          "ytd_pct": -6.622190954818417,
-          "as_of": "2026-12-23",
+          "change": -0.0500030517578125,
+          "pct_change": -0.04856079553756371,
+          "ytd_pct": -6.572263301089862,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "High Yield (HYG)",
           "ticker": "HYG",
-          "latest": 76.13500213623047,
+          "latest": 76.12000274658203,
           "previous": 76.16000366210938,
-          "change": -0.02500152587890625,
-          "pct_change": -0.03282763219107465,
-          "ytd_pct": -5.621663735776101,
-          "as_of": "2026-12-23",
+          "change": -0.04000091552734375,
+          "pct_change": -0.05252220798834434,
+          "ytd_pct": -5.640257252559162,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "Municipal (MUB)",
           "ticker": "MUB",
-          "latest": 101.48500061035156,
+          "latest": 101.4000015258789,
           "previous": 101.86000061035156,
-          "change": -0.375,
-          "pct_change": -0.36815236378654653,
-          "ytd_pct": -5.366465281665456,
-          "as_of": "2026-12-23",
+          "change": -0.45999908447265625,
+          "pct_change": -0.45159933410201514,
+          "ytd_pct": -5.445725899127081,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "Long Treasury (TLT)",
           "ticker": "TLT",
-          "latest": 79.74500274658203,
+          "latest": 79.87999725341797,
           "previous": 79.9800033569336,
-          "change": -0.2350006103515625,
-          "pct_change": -0.2938242066617642,
-          "ytd_pct": -8.370672337005518,
-          "as_of": "2026-12-23",
+          "change": -0.100006103515625,
+          "pct_change": -0.12503888386865802,
+          "ytd_pct": -8.215559722126278,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "Short Treasury (SHY)",
           "ticker": "SHY",
-          "latest": 81.07499694824219,
+          "latest": 81.06999969482422,
           "previous": 81.05000305175781,
-          "change": 0.024993896484375,
-          "pct_change": 0.030837625593195993,
-          "ytd_pct": -2.154240464592004,
-          "as_of": "2026-12-23",
+          "change": 0.01999664306640625,
+          "pct_change": 0.024671983113481896,
+          "ytd_pct": -2.1602714245016816,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "Ultra-Short T-Bill (SGOV)",
           "ticker": "SGOV",
-          "latest": 100.31849670410156,
+          "latest": 100.30000305175781,
           "previous": 100.30000305175781,
-          "change": 0.01849365234375,
-          "pct_change": 0.018438336770744385,
-          "ytd_pct": -0.09113330810717168,
-          "as_of": "2026-12-23",
+          "change": 0.0,
+          "pct_change": 0.0,
+          "ytd_pct": -0.10955144541347352,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "TIPS (TIP)",
           "ticker": "TIP",
-          "latest": 104.0250015258789,
+          "latest": 104.19000244140625,
           "previous": 104.08000183105469,
-          "change": -0.05500030517578125,
-          "pct_change": -0.052844258462888136,
-          "ytd_pct": -5.311304434785205,
-          "as_of": "2026-12-23",
+          "change": 0.1100006103515625,
+          "pct_change": 0.10568851692577627,
+          "ytd_pct": -5.161112449885656,
+          "as_of": "2026-12-22",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "commodities": {
       "rows": [
         {
           "asset": "Gold",
           "ticker": "GC=F",
-          "latest": 3622.800048828125,
+          "latest": 3622.89990234375,
           "previous": 3607.300048828125,
-          "change": 15.5,
-          "pct_change": 0.4296842455629762,
-          "ytd_pct": -16.324834462442347,
+          "change": 15.599853515625,
+          "pct_change": 0.4324523412099529,
+          "ytd_pct": -16.322528163630153,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "WTI Crude",
           "ticker": "CL=F",
-          "latest": 81.33000183105469,
+          "latest": 81.1500015258789,
           "previous": 84.33999633789062,
-          "change": -3.0099945068359375,
-          "pct_change": -3.5688814767990045,
-          "ytd_pct": 41.887652240163014,
+          "change": -3.1899948120117188,
+          "pct_change": -3.782303711790156,
+          "ytd_pct": 41.57362518828912,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Brent Crude",
           "ticker": "BZ=F",
-          "latest": 88.54000091552734,
+          "latest": 88.23999786376953,
           "previous": 93.9000015258789,
-          "change": -5.3600006103515625,
-          "pct_change": -5.70820077023571,
-          "ytd_pct": 45.74485747411908,
+          "change": -5.660003662109375,
+          "pct_change": -6.027692832943644,
+          "ytd_pct": 45.2510252901556,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Copper",
           "ticker": "HG=F",
-          "latest": 5.4710001945495605,
+          "latest": 5.480500221252441,
           "previous": 5.388500213623047,
-          "change": 0.08249998092651367,
-          "pct_change": 1.531037907689781,
-          "ytd_pct": -2.9964481549064725,
+          "change": 0.09200000762939453,
+          "pct_change": 1.7073397788275637,
+          "ytd_pct": -2.828007961151636,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Silver",
           "ticker": "SI=F",
-          "latest": 41.8650016784668,
+          "latest": 41.88999938964844,
           "previous": 40.97700119018555,
-          "change": 0.88800048828125,
-          "pct_change": 2.1670704602315705,
-          "ytd_pct": -40.6641507124416,
+          "change": 0.9129981994628906,
+          "pct_change": 2.2280747076278584,
+          "ytd_pct": -40.62872110862599,
           "as_of": "2026-12-23",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "fx_crypto": {
       "rows": [
         {
           "asset": "U.S. Dollar Index (DXY)",
           "ticker": "DX-Y.NYB",
-          "latest": 106.322998046875,
-          "previous": 106.16000366210938,
-          "change": 0.162994384765625,
-          "pct_change": 0.15353652895907063,
-          "ytd_pct": 8.029872002602149,
+          "latest": 106.32099914550781,
+          "previous": 106.11000061035156,
+          "change": 0.21099853515625,
+          "pct_change": 0.19884886810156704,
+          "ytd_pct": 8.027841011538975,
           "as_of": "2026-12-23",
           "stale": false
         },
@@ -791,127 +791,127 @@
           "asset": "EUR/USD",
           "ticker": "EURUSD=X",
           "latest": 1.0679197311401367,
-          "previous": 1.0706638097763062,
-          "change": -0.0027440786361694336,
-          "pct_change": -0.2562969450459668,
+          "previous": 1.070297122001648,
+          "change": -0.0023773908615112305,
+          "pct_change": -0.22212438141149837,
           "ytd_pct": -9.116825129253243,
-          "as_of": "2026-12-23",
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "USD/JPY",
           "ticker": "JPY=X",
-          "latest": 161.68600463867188,
-          "previous": 161.69200134277344,
-          "change": -0.0059967041015625,
-          "pct_change": -0.003708720315020402,
-          "ytd_pct": 3.1614688493614826,
-          "as_of": "2026-12-23",
+          "latest": 161.83900451660156,
+          "previous": 161.60899353027344,
+          "change": 0.230010986328125,
+          "pct_change": 0.14232561029163154,
+          "ytd_pct": 3.2590882578951534,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "GBP/USD",
           "ticker": "GBPUSD=X",
-          "latest": 1.274957299232483,
-          "previous": 1.2778098583221436,
-          "change": -0.0028525590896606445,
-          "pct_change": -0.22323815011149312,
-          "ytd_pct": -5.373940489486094,
-          "as_of": "2026-12-23",
+          "latest": 1.2755590677261353,
+          "previous": 1.2797706127166748,
+          "change": -0.004211544990539551,
+          "pct_change": -0.32908592748503235,
+          "ytd_pct": -5.32927783190048,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "USD/CNY",
           "ticker": "CNY=X",
-          "latest": 6.694900035858154,
+          "latest": 6.7052001953125,
           "previous": 6.7052001953125,
-          "change": -0.010300159454345703,
-          "pct_change": -0.15361449553059403,
-          "ytd_pct": -4.305254573628406,
+          "change": 0.0,
+          "pct_change": 0.0,
+          "ytd_pct": -4.158027410929134,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Bitcoin",
           "ticker": "BTC-USD",
-          "latest": 46892.609375,
+          "latest": 47136.73046875,
           "previous": 47983.51953125,
-          "change": -1090.91015625,
-          "pct_change": -2.2735100861860045,
-          "ytd_pct": -47.152529377882516,
-          "as_of": "2026-12-23",
+          "change": -846.7890625,
+          "pct_change": -1.7647497948717907,
+          "ytd_pct": -46.877407508953844,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "Ethereum",
           "ticker": "ETH-USD",
-          "latest": 1512.5799560546875,
+          "latest": 1529.3599853515625,
           "previous": 1545.01025390625,
-          "change": -32.4302978515625,
-          "pct_change": -2.0990344736916122,
-          "ytd_pct": -49.587293824908265,
-          "as_of": "2026-12-23",
+          "change": -15.6502685546875,
+          "pct_change": -1.0129556431822326,
+          "ytd_pct": -49.0280330181214,
+          "as_of": "2026-12-24",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "global_indexes": {
       "rows": [
         {
           "asset": "STOXX 600",
           "ticker": "^STOXX",
-          "latest": 657.0700073242188,
+          "latest": 650.5399780273438,
           "previous": 647.0999755859375,
-          "change": 9.97003173828125,
-          "pct_change": 1.5407250988154595,
-          "ytd_pct": 9.191371420665861,
-          "as_of": "2026-12-23",
+          "change": 3.44000244140625,
+          "pct_change": 0.5316029317249454,
+          "ytd_pct": 8.106216343741037,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "FTSE 100",
           "ticker": "^FTSE",
-          "latest": 10907.419921875,
+          "latest": 10802.2998046875,
           "previous": 10753.5,
-          "change": 153.919921875,
-          "pct_change": 1.4313472067233923,
-          "ytd_pct": 9.610197365515706,
-          "as_of": "2026-12-23",
+          "change": 48.7998046875,
+          "pct_change": 0.4538039213976845,
+          "ytd_pct": 8.553830518494443,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "DAX",
           "ticker": "^GDAXI",
-          "latest": 26305.619140625,
+          "latest": 25939.9296875,
           "previous": 25786.970703125,
-          "change": 518.6484375,
-          "pct_change": 2.0112809816670225,
-          "ytd_pct": 7.19774577523877,
-          "as_of": "2026-12-23",
+          "change": 152.958984375,
+          "pct_change": 0.5931638350853814,
+          "ytd_pct": 5.707528615961201,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "Nikkei 225",
           "ticker": "^N225",
-          "latest": 61438.76171875,
-          "previous": 60482.3515625,
-          "change": 956.41015625,
-          "pct_change": 1.581304515353846,
-          "ytd_pct": 18.532590932216923,
-          "as_of": "2026-12-21",
+          "latest": 60601.55078125,
+          "previous": 61013.6015625,
+          "change": -412.05078125,
+          "pct_change": -0.6753424985540494,
+          "ytd_pct": 16.91737638683034,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "Hang Seng",
           "ticker": "^HSI",
-          "latest": 22214.80078125,
-          "previous": 22006.640625,
-          "change": 208.16015625,
-          "pct_change": 0.9458970126204802,
-          "ytd_pct": -15.656451615414921,
-          "as_of": "2026-12-21",
+          "latest": 22230.6796875,
+          "previous": 22214.80078125,
+          "change": 15.87890625,
+          "pct_change": 0.07147894958122832,
+          "ytd_pct": -15.596163732990084,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
@@ -928,92 +928,92 @@
         {
           "asset": "EM Equity (EEM)",
           "ticker": "EEM",
-          "latest": 56.54999923706055,
+          "latest": 56.689998626708984,
           "previous": 57.540000915527344,
-          "change": -0.9900016784667969,
-          "pct_change": -1.7205451211587346,
-          "ytd_pct": 0.5512047463406141,
-          "as_of": "2026-12-23",
+          "change": -0.8500022888183594,
+          "pct_change": -1.4772371833400226,
+          "ytd_pct": 0.8001367973189135,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "Dev ex-US (EFA)",
           "ticker": "EFA",
-          "latest": 99.44499969482422,
+          "latest": 99.0999984741211,
           "previous": 98.62999725341797,
-          "change": 0.81500244140625,
-          "pct_change": 0.8263230904409323,
-          "ytd_pct": 2.4783581580861793,
-          "as_of": "2026-12-23",
+          "change": 0.470001220703125,
+          "pct_change": 0.4765296905519658,
+          "ytd_pct": 2.1228334080365103,
+          "as_of": "2026-12-22",
           "stale": false
         },
         {
           "asset": "MSCI World",
           "ticker": "^990100-USD-STRD",
-          "latest": 4707.10986328125,
-          "previous": 4697.39990234375,
-          "change": 9.7099609375,
-          "pct_change": 0.20670926766646483,
-          "ytd_pct": 5.891965636214447,
+          "latest": 4724.02978515625,
+          "previous": 4687.10009765625,
+          "change": 36.9296875,
+          "pct_change": 0.7879005510990991,
+          "ytd_pct": 6.272599153976868,
           "as_of": "2026-12-23",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "equity_index": {
       "rows": [
         {
           "asset": "S&P 500",
           "ticker": "^GSPC",
-          "latest": 7346.0,
-          "previous": 7349.16015625,
-          "change": -3.16015625,
-          "pct_change": -0.043000236527877066,
-          "ytd_pct": 7.1084333661038865,
+          "latest": 7378.43994140625,
+          "previous": 7318.06982421875,
+          "change": 60.3701171875,
+          "pct_change": 0.824945902917029,
+          "ytd_pct": 7.581424286674487,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Nasdaq Composite",
           "ticker": "^IXIC",
-          "latest": 24901.646484375,
-          "previous": 25017.279296875,
-          "change": -115.6328125,
-          "pct_change": -0.46221178221583875,
-          "ytd_pct": 7.170089915281143,
+          "latest": 25028.962890625,
+          "previous": 24745.98046875,
+          "change": 282.982421875,
+          "pct_change": 1.1435490391353016,
+          "ytd_pct": 7.71802600111645,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Dow Jones",
           "ticker": "^DJI",
-          "latest": 49913.859375,
-          "previous": 49799.828125,
-          "change": 114.03125,
-          "pct_change": 0.22897920393174048,
-          "ytd_pct": 3.1653432792729017,
+          "latest": 50106.4609375,
+          "previous": 49781.23046875,
+          "change": 325.23046875,
+          "pct_change": 0.6533194653638832,
+          "ytd_pct": 3.5634252260555797,
           "as_of": "2026-12-23",
           "stale": false
         },
         {
           "asset": "Russell 2000",
           "ticker": "^RUT",
-          "latest": 2678.664794921875,
-          "previous": 2695.659912109375,
-          "change": -16.9951171875,
-          "pct_change": -0.6304622148793684,
-          "ytd_pct": 6.795449610066277,
+          "latest": 2688.77978515625,
+          "previous": 2676.8701171875,
+          "change": 11.90966796875,
+          "pct_change": 0.44491019165558543,
+          "ytd_pct": 7.198723260404827,
           "as_of": "2026-12-23",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-23T18:01:07.241980+00:00"
+      "fetched_at": "2026-12-24T01:14:19.057498+00:00"
     },
     "market_wrap": {
-      "text": "In the 2026-12-23 session, the S&P 500 fell 0.04%, the Nasdaq fell 0.46% and the 10-year Treasury yield rose 0 bps to 5.02%. Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks (CNBC). PCE inflation comes in slightly higher than expected (WSJ).",
+      "text": "In the 2026-12-23 session, the S&P 500 rose 0.82%, the Nasdaq rose 1.14% and the 10-year Treasury yield rose 1 bp to 5.03%. Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks (CNBC). PCE inflation comes in slightly higher than expected (WSJ).",
       "sources": [
         {
           "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -1021,15 +1021,15 @@
           "source": "CNBC"
         },
         {
-          "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+          "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
           "source": "WSJ"
         }
       ],
       "mode": "extractive",
       "as_of": "2026-12-23",
-      "generated_at": "2026-12-23T18:01:08.349686+00:00",
-      "fetched_at": "2026-12-23T18:01:08.349868+00:00"
+      "generated_at": "2026-12-24T01:14:20.629170+00:00",
+      "fetched_at": "2026-12-24T01:14:20.629398+00:00"
     }
   }
 }
