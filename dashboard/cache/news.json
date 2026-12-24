@@ -11,28 +11,6 @@
     "priority": 4
   },
   {
-    "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-23T15:03:00+00:00",
-    "published_ts": 1798038180.0,
-    "summary": "Ten-year Treasury yields rose to 5.032% after the data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
-    "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed",
-    "category": "Fixed Income",
-    "priority": 4
-  },
-  {
-    "title": "Overall inflation eased last month, but underlying inflation hit a three-year high, underscoring how far the Federal Reserve remains from meeting its 2% goal",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-23T15:58:00+00:00",
-    "published_ts": 1798041480.0,
-    "summary": "Firm core prices will keep the Federal Reserve on course to raise rates again.",
-    "link": "https://www.wsj.com/economy/central-banking/key-inflation-measure-hits-3-year-high-259a9994?mod=rss_socialeconomyfeed",
-    "category": "Fed",
-    "priority": 3
-  },
-  {
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "source": "CNBC",
     "feed": "CNBC \u2014 Finance",
@@ -77,6 +55,28 @@
     "priority": 3
   },
   {
+    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-24T17:34:55+00:00",
+    "published_ts": 1798133695.0,
+    "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
+    "title": "U.S., China Extend Trade Truce to July",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-24T11:56:00+00:00",
+    "published_ts": 1798113360.0,
+    "summary": "Plus, smartphone thefts are sending companies hunting for a cause, and the Fed\u2019s preferred inflation measure hit a three-year high.",
+    "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_socialeconomyfeed",
+    "category": "Geopolitics",
+    "priority": 2
+  },
+  {
     "title": "Chip Stocks Swing On Trump Question",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
@@ -88,58 +88,25 @@
     "priority": 2
   },
   {
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-23T21:02:02+00:00",
-    "published_ts": 1798059722.0,
-    "summary": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
-    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-23T20:34:12+00:00",
-    "published_ts": 1798058052.0,
-    "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "How the U.S. Blockade Has Crushed Iran\u2019s Oil Exports",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-23T17:22:47+00:00",
-    "published_ts": 1798046567.0,
+    "published": "2026-12-23T17:22:48+00:00",
+    "published_ts": 1798046568.0,
     "summary": "U.S. efforts have stopped almost all of Iran\u2019s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
     "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
     "category": "Commodities",
     "priority": 2
   },
   {
-    "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-23T09:52:56+00:00",
-    "published_ts": 1798019576.0,
-    "summary": "PCE inflation comes in slightly higher than expected",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
-    "category": "Economy",
-    "priority": 2
-  },
-  {
     "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
     "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
+    "feed": "CNBC \u2014 Economy",
     "published": "2026-12-23T05:07:39+00:00",
     "published_ts": 1798002459.0,
     "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-    "category": "Markets",
+    "category": "Economy",
     "priority": 2
   },
   {
@@ -187,17 +154,6 @@
     "priority": 2
   },
   {
-    "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-17T10:30:00+00:00",
-    "published_ts": 1797503400.0,
-    "summary": "Inflation-protected securities are assuming prices come back in line with the Fed\u2019s target.",
-    "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -217,17 +173,6 @@
     "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
     "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
     "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-14T13:08:20+00:00",
-    "published_ts": 1797253700.0,
-    "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-    "category": "Fed",
     "priority": 2
   },
   {
@@ -319,6 +264,28 @@
     "priority": 2
   },
   {
+    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-24T06:07:43+00:00",
+    "published_ts": 1798092463.0,
+    "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+    "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "BOJ Governor Sees AI as Key Factor in Policymaking",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-24T04:54:00+00:00",
+    "published_ts": 1798088040.0,
+    "summary": "Bank of Japan Gov. Kazuo Ueda emphasized the importance of artificial intelligence in policymaking, with the timing of the next rate hike in focus after the central bank lifted its policy rate to a 31-year high last week.",
+    "link": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -338,39 +305,6 @@
     "summary": "Bank of Canada officials agreed this month to raise its policy rate due to a stronger-than-anticipated economic performance and concerns about companies boosting prices to recoup higher costs.",
     "link": "https://www.wsj.com/economy/central-banking/bank-of-canada-officials-opted-for-rate-boost-over-hold-minutes-say-0cf73c18?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Canada GDP Tracking Weaker After Return to Growth in October",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-23T16:14:00+00:00",
-    "published_ts": 1798042440.0,
-    "summary": "Gross domestic product rose 0.2 % from the month before in October, recouping some of the 0.3% contraction a month prior, Statistics Canada said. The agency\u2019s advance data indicates output edged down 0.1% in November.",
-    "link": "https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-23T15:45:40+00:00",
-    "published_ts": 1798040740.0,
-    "summary": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
-    "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-22T11:35:00+00:00",
-    "published_ts": 1797939300.0,
-    "summary": "Plus, Anthropic sold some expensive stock",
-    "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
-    "category": "Commodities",
     "priority": 1
   },
   {
@@ -436,6 +370,72 @@
     "published_ts": 1797523200.0,
     "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-17T03:52:12+00:00",
+    "published_ts": 1797479532.0,
+    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-16T10:30:00+00:00",
+    "published_ts": 1797417000.0,
+    "summary": "The unified spirit that drove the first Group of 20 summit in 2008 has since disintegrated.",
+    "link": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "The economy isn't doing Main Street many favors",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-15T17:00:32+00:00",
+    "published_ts": 1797354032.0,
+    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Economy",
+    "published": "2026-12-15T15:45:12+00:00",
+    "published_ts": 1797349512.0,
+    "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Canada Housing Starts Rise in November but Trend Remains Flat",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-15T14:11:00+00:00",
+    "published_ts": 1797343860.0,
+    "summary": "Housing starts across Canada came in at a seasonally adjusted annualized rate in November of 258,438 units, a 6.2% rise from the month before.",
+    "link": "https://www.wsj.com/economy/housing/canada-housing-starts-rise-in-november-but-trend-remains-flat-38c1b66a?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-11T16:00:00+00:00",
+    "published_ts": 1797004800.0,
+    "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "category": "Fed",
     "priority": 1
   }
