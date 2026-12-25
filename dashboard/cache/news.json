@@ -57,7 +57,7 @@
   {
     "title": "Price Increases Kept Pressure on U.S. Consumers in November",
     "source": "NYT",
-    "feed": "NYT \u2014 Business",
+    "feed": "NYT \u2014 Economy",
     "published": "2026-12-24T17:34:55+00:00",
     "published_ts": 1798133695.0,
     "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
@@ -74,28 +74,6 @@
     "summary": "Plus, smartphone thefts are sending companies hunting for a cause, and the Fed\u2019s preferred inflation measure hit a three-year high.",
     "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_socialeconomyfeed",
     "category": "Geopolitics",
-    "priority": 2
-  },
-  {
-    "title": "Chip Stocks Swing On Trump Question",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-23T21:26:00+00:00",
-    "published_ts": 1798061160.0,
-    "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-    "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-    "category": "Fixed Income",
-    "priority": 2
-  },
-  {
-    "title": "How the U.S. Blockade Has Crushed Iran\u2019s Oil Exports",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-23T17:22:48+00:00",
-    "published_ts": 1798046568.0,
-    "summary": "U.S. efforts have stopped almost all of Iran\u2019s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
-    "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-    "category": "Commodities",
     "priority": 2
   },
   {
@@ -264,6 +242,50 @@
     "priority": 2
   },
   {
+    "title": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-25T15:34:32+00:00",
+    "published_ts": 1798212872.0,
+    "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+    "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-25T10:00:50+00:00",
+    "published_ts": 1798192850.0,
+    "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+    "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-25T10:00:48+00:00",
+    "published_ts": 1798192848.0,
+    "summary": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
+    "link": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Some left-leaning cities are easing affordable-housing mandates for developers as high interest rates and rising construction costs stall projects",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-25T04:15:00+00:00",
+    "published_ts": 1798172100.0,
+    "summary": "Rising costs have made it harder to force developers to set aside some units with artificially low prices.",
+    "link": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
@@ -305,17 +327,6 @@
     "summary": "Bank of Japan Gov. Kazuo Ueda emphasized the importance of artificial intelligence in policymaking, with the timing of the next rate hike in focus after the central bank lifted its policy rate to a 31-year high last week.",
     "link": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed",
     "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-24T00:27:47+00:00",
-    "published_ts": 1798072067.0,
-    "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-    "category": "Commodities",
     "priority": 1
   },
   {
@@ -425,17 +436,6 @@
     "published_ts": 1797349512.0,
     "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
     "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Canada Housing Starts Rise in November but Trend Remains Flat",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-15T14:11:00+00:00",
-    "published_ts": 1797343860.0,
-    "summary": "Housing starts across Canada came in at a seasonally adjusted annualized rate in November of 258,438 units, a 6.2% rise from the month before.",
-    "link": "https://www.wsj.com/economy/housing/canada-housing-starts-rise-in-november-but-trend-remains-flat-38c1b66a?mod=rss_socialeconomyfeed",
     "category": "Economy",
     "priority": 1
   }
