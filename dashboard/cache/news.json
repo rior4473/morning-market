@@ -264,6 +264,28 @@
     "priority": 2
   },
   {
+    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-24T19:09:46+00:00",
+    "published_ts": 1798139386.0,
+    "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+    "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Trade Truce Helps Extend Stock Rally",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-24T18:21:00+00:00",
+    "published_ts": 1798136460.0,
+    "summary": "Plus, Anthropic gains and yields stay high",
+    "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+    "category": "Fixed Income",
+    "priority": 1
+  },
+  {
     "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -294,17 +316,6 @@
     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
     "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-23T18:52:00+00:00",
-    "published_ts": 1798051920.0,
-    "summary": "Bank of Canada officials agreed this month to raise its policy rate due to a stronger-than-anticipated economic performance and concerns about companies boosting prices to recoup higher costs.",
-    "link": "https://www.wsj.com/economy/central-banking/bank-of-canada-officials-opted-for-rate-boost-over-hold-minutes-say-0cf73c18?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 1
   },
   {
@@ -426,17 +437,6 @@
     "summary": "Housing starts across Canada came in at a seasonally adjusted annualized rate in November of 258,438 units, a 6.2% rise from the month before.",
     "link": "https://www.wsj.com/economy/housing/canada-housing-starts-rise-in-november-but-trend-remains-flat-38c1b66a?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-12-11T16:00:00+00:00",
-    "published_ts": 1797004800.0,
-    "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-    "category": "Fed",
     "priority": 1
   }
 ]
