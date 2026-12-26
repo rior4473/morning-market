@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:53:03.167859+00:00",
+  "generated_at": "2026-12-26T00:59:12.904474+00:00",
   "sections": {
     "yields": {
       "rows": [
@@ -104,7 +104,7 @@
         }
       ],
       "source": "U.S. Treasury (Daily Par Yields)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "key_rates": {
       "rows": [
@@ -240,7 +240,7 @@
         }
       ],
       "source": "FRED",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "credit": {
       "rows": [
@@ -285,7 +285,7 @@
         }
       ],
       "source": "ICE BofA / Moody's via FRED",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "spreads": {
       "rows": [
@@ -340,7 +340,7 @@
         }
       ],
       "source": "U.S. Treasury (+ EFFR via FRED)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "curve": {
       "points": [
@@ -439,24 +439,24 @@
           "30Y": 5.24
         },
         "1y": {
-          "1M": 3.72,
-          "3M": 3.69,
-          "6M": 3.59,
-          "1Y": 3.5,
-          "2Y": 3.47,
-          "3Y": 3.56,
-          "5Y": 3.7,
-          "7Y": 3.91,
-          "10Y": 4.15,
-          "20Y": 4.75,
-          "30Y": 4.79
+          "1M": 3.7,
+          "3M": 3.64,
+          "6M": 3.58,
+          "1Y": 3.49,
+          "2Y": 3.46,
+          "3Y": 3.54,
+          "5Y": 3.68,
+          "7Y": 3.89,
+          "10Y": 4.14,
+          "20Y": 4.76,
+          "30Y": 4.81
         }
       },
       "shape": "Flat",
       "spread_10y_2y": 0.1900000000000004,
       "as_of": "2026-12-24",
       "source": "U.S. Treasury (Daily Par Yields)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "macro": {
       "rows": [
@@ -506,7 +506,7 @@
         }
       ],
       "source": "FRED (BLS/BEA)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "jpm_focus": {
       "rows": [
@@ -556,7 +556,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "volatility_futures": {
       "rows": [
@@ -617,7 +617,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "fixed_income": {
       "rows": [
@@ -711,7 +711,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "commodities": {
       "rows": [
@@ -772,7 +772,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "fx_crypto": {
       "rows": [
@@ -790,72 +790,72 @@
         {
           "asset": "EUR/USD",
           "ticker": "EURUSD=X",
-          "latest": 1.0715816020965576,
-          "previous": 1.067463755607605,
-          "change": 0.004117846488952637,
-          "pct_change": 0.3857598412424542,
-          "ytd_pct": -8.805188918420056,
-          "as_of": "2026-12-25",
+          "latest": 1.067463755607605,
+          "previous": 1.070297122001648,
+          "change": -0.0028333663940429688,
+          "pct_change": -0.26472708706756726,
+          "ytd_pct": -9.155630015848626,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "USD/JPY",
           "ticker": "JPY=X",
-          "latest": 161.8000030517578,
-          "previous": 161.8090057373047,
-          "change": -0.009002685546875,
-          "pct_change": -0.005563772860387493,
-          "ytd_pct": 3.234203924773376,
-          "as_of": "2026-12-25",
+          "latest": 161.8090057373047,
+          "previous": 161.60899353027344,
+          "change": 0.20001220703125,
+          "pct_change": 0.12376304230481003,
+          "ytd_pct": 3.239947960979107,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "GBP/USD",
           "ticker": "GBPUSD=X",
-          "latest": 1.2791650295257568,
-          "previous": 1.275022268295288,
-          "change": 0.00414276123046875,
-          "pct_change": 0.32491677466995494,
-          "ytd_pct": -5.061646942576545,
-          "as_of": "2026-12-25",
+          "latest": 1.275022268295288,
+          "previous": 1.2797706127166748,
+          "change": -0.004748344421386719,
+          "pct_change": -0.3710308999287783,
+          "ytd_pct": -5.369118550424255,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "USD/CNY",
           "ticker": "CNY=X",
-          "latest": 6.670199871063232,
+          "latest": 6.7052001953125,
           "previous": 6.7052001953125,
-          "change": -0.03500032424926758,
-          "pct_change": -0.5219877591982378,
-          "ytd_pct": -4.658310776018214,
-          "as_of": "2026-12-25",
+          "change": 0.0,
+          "pct_change": 0.0,
+          "ytd_pct": -4.158027410929134,
+          "as_of": "2026-12-24",
           "stale": false
         },
         {
           "asset": "Bitcoin",
           "ticker": "BTC-USD",
-          "latest": 49367.03125,
+          "latest": 49880.91015625,
           "previous": 49187.49609375,
-          "change": 179.53515625,
-          "pct_change": 0.3650016172968248,
-          "ytd_pct": -44.363882316251875,
-          "as_of": "2026-12-25",
+          "change": 693.4140625,
+          "pct_change": 1.4097364524886,
+          "ytd_pct": -43.78474626979737,
+          "as_of": "2026-12-26",
           "stale": false
         },
         {
           "asset": "Ethereum",
           "ticker": "ETH-USD",
-          "latest": 1569.4000244140625,
+          "latest": 1587.0999755859375,
           "previous": 1559.9957275390625,
-          "change": 9.404296875,
-          "pct_change": 0.6028411943047783,
-          "ytd_pct": -47.69354044044504,
-          "as_of": "2026-12-25",
+          "change": 27.104248046875,
+          "pct_change": 1.7374565563479278,
+          "ytd_pct": -47.10361960077675,
+          "as_of": "2026-12-26",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "global_indexes": {
       "rows": [
@@ -960,7 +960,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "equity_index": {
       "rows": [
@@ -1010,7 +1010,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2026-12-25T17:53:01.654062+00:00"
+      "fetched_at": "2026-12-26T00:59:11.972550+00:00"
     },
     "market_wrap": {
       "text": "In the 2026-12-24 session, the S&P 500 rose 0.71%, the Nasdaq rose 0.63% and the 10-year Treasury yield rose 1 bp to 5.04%. Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks (CNBC). Kazuo Ueda emphasized the importance of artificial intelligence in policymaking, with the timing of the next rate hike in focus after the central bank lifted its policy rate to a 31-year high last week (WSJ).",
@@ -1028,8 +1028,8 @@
       ],
       "mode": "extractive",
       "as_of": "2026-12-24",
-      "generated_at": "2026-12-25T17:53:03.167588+00:00",
-      "fetched_at": "2026-12-25T17:53:03.167859+00:00"
+      "generated_at": "2026-12-26T00:59:12.904167+00:00",
+      "fetched_at": "2026-12-26T00:59:12.904474+00:00"
     }
   }
 }
