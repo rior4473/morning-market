@@ -55,6 +55,17 @@
     "priority": 3
   },
   {
+    "title": "Don\u2019t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-27T13:15:00+00:00",
+    "published_ts": 1798377300.0,
+    "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
+    "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+    "category": "Commodities",
+    "priority": 2
+  },
+  {
     "title": "Price Increases Kept Pressure on U.S. Consumers in November",
     "source": "NYT",
     "feed": "NYT \u2014 Economy",
@@ -242,13 +253,57 @@
     "priority": 2
   },
   {
-    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+    "title": "Switzerland\u2019s Rieter to cut 100 jobs at Heinsberg plant in Germany",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-27T17:28:12.467772+00:00",
+    "published_ts": 1798392492.467772,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2026-12-26T15:31:45+00:00",
-    "published_ts": 1798299105.0,
-    "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-    "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "published": "2026-12-27T13:25:20+00:00",
+    "published_ts": 1798377920.0,
+    "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration\u2019s record.",
+    "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-27T10:30:00+00:00",
+    "published_ts": 1798367400.0,
+    "summary": "Asset-backed lending is private-credit\u2019s recent growth engine and it\u2019s putting these shadow banks in some obscure niche industries.",
+    "link": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-27T10:00:41+00:00",
+    "published_ts": 1798365641.0,
+    "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
+    "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Your Home Insurance Claim Was Denied. Here\u2019s What to Do Next.",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-27T02:00:00+00:00",
+    "published_ts": 1798336800.0,
+    "summary": "Homeowners and insurance experts share strategies on how to get claims paid\u2014and at a sum commensurate with the damage.",
+    "link": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
     "category": "Markets",
     "priority": 1
   },
@@ -261,17 +316,6 @@
     "summary": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
     "link": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "The S&P 500\u2019s earnings growth runs through Nvidia and Micron \u2014 for now",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-26T13:01:00+00:00",
-    "published_ts": 1798290060.0,
-    "summary": "Nvidia and Micron are poised to lift S&amp;P 500 profit growth for one more year. Then come the tough questions.",
-    "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-    "category": "Equities",
     "priority": 1
   },
   {
@@ -305,39 +349,6 @@
     "summary": "Rising costs have made it harder to force developers to set aside some units with artificially low prices.",
     "link": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "Trade Truce Helps Extend Stock Rally",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-24T18:21:00+00:00",
-    "published_ts": 1798136460.0,
-    "summary": "Plus, Anthropic gains and yields stay high",
-    "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
-    "category": "Fixed Income",
-    "priority": 1
-  },
-  {
-    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-24T06:07:43+00:00",
-    "published_ts": 1798092463.0,
-    "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
-    "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "BOJ Governor Sees AI as Key Factor in Policymaking",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-24T04:54:00+00:00",
-    "published_ts": 1798088040.0,
-    "summary": "Bank of Japan Gov. Kazuo Ueda emphasized the importance of artificial intelligence in policymaking, with the timing of the next rate hike in focus after the central bank lifted its policy rate to a 31-year high last week.",
-    "link": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed",
-    "category": "Fed",
     "priority": 1
   },
   {
@@ -425,17 +436,6 @@
     "published_ts": 1797417000.0,
     "summary": "The unified spirit that drove the first Group of 20 summit in 2008 has since disintegrated.",
     "link": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "The economy isn't doing Main Street many favors",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Economy",
-    "published": "2026-12-15T17:00:32+00:00",
-    "published_ts": 1797354032.0,
-    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
     "category": "Economy",
     "priority": 1
   }
