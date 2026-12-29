@@ -264,14 +264,36 @@
     "priority": 2
   },
   {
-    "title": "S&P/Case-Shiller home prices and Treasury auction among key data due Tuesday",
+    "title": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-28T21:37:21.282345+00:00",
-    "published_ts": 1798493841.282345,
+    "published": "2026-12-29T03:31:22.857343+00:00",
+    "published_ts": 1798515082.857343,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997",
+    "link": "https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
     "category": "Fixed Income",
+    "priority": 1
+  },
+  {
+    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-29T01:13:25+00:00",
+    "published_ts": 1798506805.0,
+    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-29T00:21:14+00:00",
+    "published_ts": 1798503674.0,
+    "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "category": "Commodities",
     "priority": 1
   },
   {
@@ -330,17 +352,6 @@
     "priority": 1
   },
   {
-    "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-28T16:52:31+00:00",
-    "published_ts": 1798476751.0,
-    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
     "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -360,17 +371,6 @@
     "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be \u2018inevitable\u2019 due to a chip export bill",
     "link": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
     "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Munis Are Now Offering Stock-Like Returns\u2014at a Fraction of the Risk",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-28T10:30:00+00:00",
-    "published_ts": 1798453800.0,
-    "summary": "Yields are the highest in nearly 20 years, offering returns rivaling the stock market.",
-    "link": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
-    "category": "Fixed Income",
     "priority": 1
   },
   {
