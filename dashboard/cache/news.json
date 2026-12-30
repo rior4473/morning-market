@@ -66,7 +66,7 @@
     "priority": 3
   },
   {
-    "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+    "title": "Stock Market News, Dec. 29, 2026: Treasury Yields Rise, Stocks Slip",
     "source": "WSJ",
     "feed": "WSJ \u2014 Markets",
     "published": "2026-12-29T09:59:19+00:00",
@@ -231,17 +231,6 @@
     "priority": 2
   },
   {
-    "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-11-20T15:00:00+00:00",
-    "published_ts": 1795186800.0,
-    "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-    "category": "Fed",
-    "priority": 2
-  },
-  {
     "title": "U.S. stock futures and bond yields drop on reports Putin has updated nuclear doctrine",
     "source": "MarketWatch",
     "feed": "MarketWatch \u2014 Markets",
@@ -253,14 +242,36 @@
     "priority": 2
   },
   {
-    "title": "Goldman Sachs Nielsen data shows mixed carbonates results in Europe",
+    "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-29T18:59:06.566706+00:00",
-    "published_ts": 1798570746.566706,
+    "published": "2026-12-30T01:48:23.994590+00:00",
+    "published_ts": 1798595303.99459,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-nielsen-data-shows-mixed-carbonates-results-in-europe-93CH-5106375",
-    "category": "Commodities",
+    "link": "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
+    "category": "Fixed Income",
+    "priority": 1
+  },
+  {
+    "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-30T01:48:23.994482+00:00",
+    "published_ts": 1798595303.994482,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-29T21:20:59+00:00",
+    "published_ts": 1798579259.0,
+    "summary": "Wall Street\u2019s forecasts largely failed to anticipate the volatile market run in 2026. Here\u2019s what strategists are saying about the year ahead.",
+    "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+    "category": "Markets",
     "priority": 1
   },
   {
@@ -319,39 +330,6 @@
     "priority": 1
   },
   {
-    "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-29T12:21:20+00:00",
-    "published_ts": 1798546880.0,
-    "summary": "Wall Street\u2019s forecasts largely failed to anticipate the volatile market run in 2026. Here\u2019s what strategists are saying about the year ahead.",
-    "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-29T11:19:30+00:00",
-    "published_ts": 1798543170.0,
-    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-29T03:44:43+00:00",
-    "published_ts": 1798515883.0,
-    "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -396,17 +374,6 @@
     "priority": 1
   },
   {
-    "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-27T10:00:41+00:00",
-    "published_ts": 1798365641.0,
-    "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
-    "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
     "title": "China Industrial Profit Growth Slows in November",
     "source": "WSJ",
     "feed": "WSJ \u2014 Economy",
@@ -436,6 +403,39 @@
     "published_ts": 1797918780.0,
     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
     "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin\u2026",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-21T21:00:00+00:00",
+    "published_ts": 1797886800.0,
+    "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-18T16:52:00+00:00",
+    "published_ts": 1797612720.0,
+    "summary": "Scarce inventory, feeble construction and the effects of the mortgage rate lock-in are driving up prices.",
+    "link": "https://www.wsj.com/economy/housing/why-the-hottest-market-for-home-sellers-right-now-is-chicago-37c99185?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+    "source": "NYT",
+    "feed": "NYT \u2014 Economy",
+    "published": "2026-12-18T02:34:47+00:00",
+    "published_ts": 1797561287.0,
+    "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+    "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
     "category": "Geopolitics",
     "priority": 1
   }
