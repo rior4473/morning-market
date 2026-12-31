@@ -1,5 +1,16 @@
 [
   {
+    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-30T19:42:00+00:00",
+    "published_ts": 1798659720.0,
+    "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "category": "Fed",
+    "priority": 4
+  },
+  {
     "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -11,24 +22,35 @@
     "priority": 4
   },
   {
-    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote \u2014 and the next one.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-30T16:41:00+00:00",
-    "published_ts": 1798648860.0,
-    "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
-    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2026-12-31T01:32:36.789430+00:00",
+    "published_ts": 1798680756.78943,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
     "category": "Fed",
     "priority": 3
   },
   {
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-30T13:48:35+00:00",
-    "published_ts": 1798638515.0,
-    "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+    "title": "The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-30T19:54:00+00:00",
+    "published_ts": 1798660440.0,
+    "summary": "Minutes of the central bank\u2019s December meeting signal officials\u2019 concerns that two 2026 rate hikes haven\u2019t done enough to tame rising prices.",
+    "link": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed",
+    "category": "Fed",
+    "priority": 3
+  },
+  {
+    "title": "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-30T19:49:34+00:00",
+    "published_ts": 1798660174.0,
+    "summary": "Minutes from the Federal Reserve\u2019s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank\u2019s 2 percent target.",
+    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
     "category": "Fed",
     "priority": 3
   },
@@ -55,17 +77,6 @@
     "priority": 3
   },
   {
-    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-17T19:40:59+00:00",
-    "published_ts": 1797536459.0,
-    "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "category": "Geopolitics",
-    "priority": 3
-  },
-  {
     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -77,11 +88,33 @@
     "priority": 3
   },
   {
+    "title": "South Korea\u2019s Annual Inflation Accelerates in 2026",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-30T23:40:00+00:00",
+    "published_ts": 1798674000.0,
+    "summary": "South Korea\u2019s inflation accelerated more than expected in December, remaining above the central bank\u2019s 2% target and bringing the 2026 average to 2.7%, up from 2.1% in 2025.",
+    "link": "https://www.wsj.com/economy/south-koreas-annual-inflation-accelerates-in-2026-e8149107?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 2
+  },
+  {
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Finance",
+    "published": "2026-12-30T19:43:41+00:00",
+    "published_ts": 1798659821.0,
+    "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "category": "Fed",
+    "priority": 2
+  },
+  {
     "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
     "source": "MarketWatch",
     "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-30T18:34:00+00:00",
-    "published_ts": 1798655640.0,
+    "published": "2026-12-30T19:41:00+00:00",
+    "published_ts": 1798659660.0,
     "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
     "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
     "category": "Fixed Income",
@@ -118,6 +151,17 @@
     "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here\u2019s what DealBook will be watching.",
     "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
     "category": "Markets",
+    "priority": 2
+  },
+  {
+    "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-30T10:08:56+00:00",
+    "published_ts": 1798625336.0,
+    "summary": "Market was already bracing for more rate increases in 2027",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+    "category": "Fed",
     "priority": 2
   },
   {
@@ -231,17 +275,6 @@
     "priority": 2
   },
   {
-    "title": "Inflation Eased in November, but Price Increases Remain Widespread",
-    "source": "NYT",
-    "feed": "NYT \u2014 Economy",
-    "published": "2026-12-10T17:36:52+00:00",
-    "published_ts": 1796924212.0,
-    "summary": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
-    "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
-    "category": "Commodities",
-    "priority": 2
-  },
-  {
     "title": "Federal Reserve issues FOMC statement",
     "source": "Federal Reserve",
     "feed": "Federal Reserve",
@@ -297,13 +330,79 @@
     "priority": 2
   },
   {
-    "title": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
+    "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
     "source": "Investing.com",
     "feed": "Investing.com \u2014 Economy",
-    "published": "2026-12-30T18:36:47.825563+00:00",
-    "published_ts": 1798655807.825563,
+    "published": "2026-12-31T01:32:36.789248+00:00",
+    "published_ts": 1798680756.789248,
     "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "link": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-31T00:24:13+00:00",
+    "published_ts": 1798676653.0,
+    "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+    "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-30T22:42:00+00:00",
+    "published_ts": 1798670520.0,
+    "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2026-12-30T21:14:43+00:00",
+    "published_ts": 1798665283.0,
+    "summary": "Wall Street\u2019s forecasts largely failed to anticipate the volatile market run in 2026. Here\u2019s what strategists are saying about the year ahead.",
+    "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2026-12-30T20:11:00+00:00",
+    "published_ts": 1798661460.0,
+    "summary": "Annualized revenue run-rate for Palantir\u2019s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair\u2019s Louie DiPalma.",
+    "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2026-12-30T19:47:49+00:00",
+    "published_ts": 1798660069.0,
+    "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-30T19:00:00+00:00",
+    "published_ts": 1798657200.0,
+    "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
     "category": "Fed",
     "priority": 1
   },
@@ -338,105 +437,6 @@
     "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
     "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
     "category": "Crypto",
-    "priority": 1
-  },
-  {
-    "title": "Stock Market Today: Stocks Drop to Session Lows",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-30T10:08:56+00:00",
-    "published_ts": 1798625336.0,
-    "summary": "Investors await clues on interest-rate trajectory next year",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
-    "category": "Equities",
-    "priority": 1
-  },
-  {
-    "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-29T21:20:59+00:00",
-    "published_ts": 1798579259.0,
-    "summary": "Wall Street\u2019s forecasts largely failed to anticipate the volatile market run in 2026. Here\u2019s what strategists are saying about the year ahead.",
-    "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-29T18:28:32+00:00",
-    "published_ts": 1798568912.0,
-    "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-    "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-29T17:31:00+00:00",
-    "published_ts": 1798565460.0,
-    "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "U.S. Home Price Growth Moderated Slightly in October",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-29T14:23:00+00:00",
-    "published_ts": 1798554180.0,
-    "summary": "The S&amp;P Cotality Case-Shiller National Home Price Index rose 1.9% in the 12 months through October, slower than the 2.1% gain in September.",
-    "link": "https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-28T17:31:11+00:00",
-    "published_ts": 1798479071.0,
-    "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-    "category": "Commodities",
-    "priority": 1
-  },
-  {
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-22T05:53:00+00:00",
-    "published_ts": 1797918780.0,
-    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "category": "Geopolitics",
-    "priority": 1
-  },
-  {
-    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin\u2026",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-12-21T21:00:00+00:00",
-    "published_ts": 1797886800.0,
-    "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-18T16:52:00+00:00",
-    "published_ts": 1797612720.0,
-    "summary": "Scarce inventory, feeble construction and the effects of the mortgage rate lock-in are driving up prices.",
-    "link": "https://www.wsj.com/economy/housing/why-the-hottest-market-for-home-sellers-right-now-is-chicago-37c99185?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 1
   }
 ]
