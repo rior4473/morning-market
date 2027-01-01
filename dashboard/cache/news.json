@@ -1,16 +1,5 @@
 [
   {
-    "title": "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Markets",
-    "published": "2026-12-31T10:06:36+00:00",
-    "published_ts": 1798711596.0,
-    "summary": "Copper rises on tariff announcement; stocks retreat in final session of year",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
-    "category": "Fixed Income",
-    "priority": 4
-  },
-  {
     "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "source": "CNBC",
     "feed": "CNBC \u2014 Economy",
@@ -20,6 +9,17 @@
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
     "category": "Economy",
     "priority": 4
+  },
+  {
+    "title": "Australia\u2019s Economy Is Faltering and Fears of Recession Are Growing",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2027-01-01T05:00:26+00:00",
+    "published_ts": 1798779626.0,
+    "summary": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+    "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+    "category": "Economy",
+    "priority": 3
   },
   {
     "title": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
@@ -66,14 +66,14 @@
     "priority": 3
   },
   {
-    "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
-    "source": "Investing.com",
-    "feed": "Investing.com \u2014 Economy",
-    "published": "2027-01-01T01:49:47.061496+00:00",
-    "published_ts": 1798768187.061496,
-    "summary": "",
-    "link": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
-    "category": "Fixed Income",
+    "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+    "source": "NYT",
+    "feed": "NYT \u2014 Business",
+    "published": "2027-01-01T14:00:05+00:00",
+    "published_ts": 1798812005.0,
+    "summary": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+    "link": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+    "category": "Markets",
     "priority": 2
   },
   {
@@ -85,17 +85,6 @@
     "summary": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
     "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed",
     "category": "Geopolitics",
-    "priority": 2
-  },
-  {
-    "title": "South Korea\u2019s Annual Inflation Accelerates in 2026",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-30T23:40:00+00:00",
-    "published_ts": 1798674000.0,
-    "summary": "South Korea\u2019s inflation accelerated more than expected in December, remaining above the central bank\u2019s 2% target and bringing the 2026 average to 2.7%, up from 2.1% in 2025.",
-    "link": "https://www.wsj.com/economy/south-koreas-annual-inflation-accelerates-in-2026-e8149107?mod=rss_socialeconomyfeed",
-    "category": "Economy",
     "priority": 2
   },
   {
@@ -118,17 +107,6 @@
     "summary": "Consumer prices in the eurozone\u2019s fourth largest economy fell more than expected in December, as fuel prices dipped, a reassuring sign of cooling price pressures for the ECB after it raised interest rates this month.",
     "link": "https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b?mod=rss_socialeconomyfeed",
     "category": "Economy",
-    "priority": 2
-  },
-  {
-    "title": "The Fed, A.I. and Other Big Questions for 2027",
-    "source": "NYT",
-    "feed": "NYT \u2014 Business",
-    "published": "2026-12-30T12:16:46+00:00",
-    "published_ts": 1798633006.0,
-    "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here\u2019s what DealBook will be watching.",
-    "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-    "category": "Markets",
     "priority": 2
   },
   {
@@ -300,8 +278,8 @@
     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
-    "published": "2027-01-01T01:16:43+00:00",
-    "published_ts": 1798766203.0,
+    "published": "2027-01-01T02:39:54+00:00",
+    "published_ts": 1798771194.0,
     "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
     "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
     "category": "Geopolitics",
@@ -374,39 +352,6 @@
     "priority": 1
   },
   {
-    "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-31T19:21:00+00:00",
-    "published_ts": 1798744860.0,
-    "summary": "2026 was supposed to be a reset for the housing market. It wasn\u2019t.",
-    "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-    "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-    "source": "MarketWatch",
-    "feed": "MarketWatch \u2014 Top",
-    "published": "2026-12-31T18:43:00+00:00",
-    "published_ts": 1798742580.0,
-    "summary": "\u201cAt some point, something is going to crack,\u201d says one economist \u2014 and that\u2019s when the bond market is going to rally.",
-    "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-    "category": "Fixed Income",
-    "priority": 1
-  },
-  {
-    "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Top News",
-    "published": "2026-12-31T18:06:35+00:00",
-    "published_ts": 1798740395.0,
-    "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-    "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-    "category": "Wealth Mgmt",
-    "priority": 1
-  },
-  {
     "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
     "source": "CNBC",
     "feed": "CNBC \u2014 Top News",
@@ -437,6 +382,61 @@
     "summary": "The U.S. grew briskly in 2026 despite obstacles and before AI\u2019s greatest benefits kicked in. That bodes well for the new year.",
     "link": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1?mod=rss_socialeconomyfeed",
     "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Turbulence in the AI Trade Has Barely Dented Wall Street\u2019s Optimistic Outlook",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Markets",
+    "published": "2026-12-31T02:00:00+00:00",
+    "published_ts": 1798682400.0,
+    "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
+    "link": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+    "category": "Equities",
+    "priority": 1
+  },
+  {
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Finance",
+    "published": "2026-12-30T19:47:49+00:00",
+    "published_ts": 1798660069.0,
+    "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+    "category": "Markets",
+    "priority": 1
+  },
+  {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "source": "Federal Reserve",
+    "feed": "Federal Reserve",
+    "published": "2026-12-30T19:00:00+00:00",
+    "published_ts": 1798657200.0,
+    "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "category": "Fed",
+    "priority": 1
+  },
+  {
+    "title": "U.S. Home Price Growth Moderated Slightly in October",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2026-12-29T14:23:00+00:00",
+    "published_ts": 1798554180.0,
+    "summary": "The S&amp;P Cotality Case-Shiller National Home Price Index rose 1.9% in the 12 months through October, slower than the 2.1% gain in September.",
+    "link": "https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135?mod=rss_socialeconomyfeed",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Finance",
+    "published": "2026-12-28T17:31:11+00:00",
+    "published_ts": 1798479071.0,
+    "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+    "category": "Commodities",
     "priority": 1
   }
 ]
