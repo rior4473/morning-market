@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:57:49.230343+00:00",
+  "generated_at": "2027-01-02T01:51:32.919523+00:00",
   "sections": {
     "yields": {
       "rows": [
@@ -104,7 +104,7 @@
         }
       ],
       "source": "U.S. Treasury (Daily Par Yields)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "key_rates": {
       "rows": [
@@ -240,7 +240,7 @@
         }
       ],
       "source": "FRED",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "credit": {
       "rows": [
@@ -285,7 +285,7 @@
         }
       ],
       "source": "ICE BofA / Moody's via FRED",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "spreads": {
       "rows": [
@@ -340,7 +340,7 @@
         }
       ],
       "source": "U.S. Treasury (+ EFFR via FRED)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "curve": {
       "points": [
@@ -426,37 +426,37 @@
           "30Y": 5.59
         },
         "1m": {
-          "1M": 4.3,
-          "3M": 4.32,
+          "1M": 4.29,
+          "3M": 4.33,
           "6M": 4.52,
-          "1Y": 4.69,
-          "2Y": 4.84,
-          "3Y": 4.85,
-          "5Y": 4.89,
-          "7Y": 4.96,
-          "10Y": 5.06,
+          "1Y": 4.72,
+          "2Y": 4.86,
+          "3Y": 4.88,
+          "5Y": 4.91,
+          "7Y": 4.98,
+          "10Y": 5.07,
           "20Y": 5.46,
-          "30Y": 5.41
+          "30Y": 5.42
         },
         "1y": {
-          "1M": 3.74,
-          "3M": 3.67,
-          "6M": 3.59,
-          "1Y": 3.48,
+          "1M": 3.72,
+          "3M": 3.65,
+          "6M": 3.58,
+          "1Y": 3.47,
           "2Y": 3.47,
           "3Y": 3.55,
-          "5Y": 3.73,
-          "7Y": 3.94,
-          "10Y": 4.18,
-          "20Y": 4.79,
-          "30Y": 4.84
+          "5Y": 3.74,
+          "7Y": 3.95,
+          "10Y": 4.19,
+          "20Y": 4.81,
+          "30Y": 4.86
         }
       },
       "shape": "Normal",
       "spread_10y_2y": 0.22999999999999954,
       "as_of": "2026-12-31",
       "source": "U.S. Treasury (Daily Par Yields)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "macro": {
       "rows": [
@@ -506,7 +506,7 @@
         }
       ],
       "source": "FRED (BLS/BEA)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "jpm_focus": {
       "rows": [
@@ -556,7 +556,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "volatility_futures": {
       "rows": [
@@ -617,7 +617,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "fixed_income": {
       "rows": [
@@ -711,7 +711,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "commodities": {
       "rows": [
@@ -772,7 +772,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "fx_crypto": {
       "rows": [
@@ -790,34 +790,34 @@
         {
           "asset": "EUR/USD",
           "ticker": "EURUSD=X",
-          "latest": 1.0551862716674805,
-          "previous": 1.059714913368225,
-          "change": -0.004528641700744629,
-          "pct_change": -0.4273452834923949,
-          "ytd_pct": 0.0,
-          "as_of": "2027-01-01",
+          "latest": 1.059714913368225,
+          "previous": 1.062925100326538,
+          "change": -0.0032101869583129883,
+          "pct_change": -0.3020144088540948,
+          "ytd_pct": null,
+          "as_of": "2026-12-31",
           "stale": false
         },
         {
           "asset": "USD/JPY",
           "ticker": "JPY=X",
-          "latest": 162.5500030517578,
-          "previous": 162.427001953125,
-          "change": 0.1230010986328125,
-          "pct_change": 0.07572700176311174,
-          "ytd_pct": 0.0,
-          "as_of": "2027-01-01",
+          "latest": 162.427001953125,
+          "previous": 162.73599243164062,
+          "change": -0.308990478515625,
+          "pct_change": -0.18987224270342068,
+          "ytd_pct": null,
+          "as_of": "2026-12-31",
           "stale": false
         },
         {
           "asset": "GBP/USD",
           "ticker": "GBPUSD=X",
-          "latest": 1.266688585281372,
-          "previous": 1.2700831890106201,
-          "change": -0.003394603729248047,
-          "pct_change": -0.2672741249250298,
-          "ytd_pct": 0.0,
-          "as_of": "2027-01-01",
+          "latest": 1.2700831890106201,
+          "previous": 1.273236632347107,
+          "change": -0.0031534433364868164,
+          "pct_change": -0.24767142700518308,
+          "ytd_pct": null,
+          "as_of": "2026-12-31",
           "stale": false
         },
         {
@@ -828,34 +828,34 @@
           "change": -0.05089998245239258,
           "pct_change": -0.7591120469151086,
           "ytd_pct": 0.0,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "stale": false
         },
         {
           "asset": "Bitcoin",
           "ticker": "BTC-USD",
-          "latest": 48986.66015625,
+          "latest": 47142.62890625,
           "previous": 49323.1875,
-          "change": -336.52734375,
-          "pct_change": -0.6822903401164007,
+          "change": -2180.55859375,
+          "pct_change": -4.420960412888968,
           "ytd_pct": 0.0,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "stale": false
         },
         {
           "asset": "Ethereum",
           "ticker": "ETH-USD",
-          "latest": 1613.0,
+          "latest": 1545.31005859375,
           "previous": 1597.609375,
-          "change": 15.390625,
-          "pct_change": 0.963353448022925,
+          "change": -52.29931640625,
+          "pct_change": -3.2735984918872925,
           "ytd_pct": 0.0,
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "stale": false
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "global_indexes": {
       "rows": [
@@ -960,7 +960,7 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "equity_index": {
       "rows": [
@@ -1010,10 +1010,10 @@
         }
       ],
       "source": "Yahoo Finance (delayed)",
-      "fetched_at": "2027-01-01T18:57:48.132195+00:00"
+      "fetched_at": "2027-01-02T01:51:32.054559+00:00"
     },
     "market_wrap": {
-      "text": "In the 2026-12-31 session, the S&P 500 fell 0.90%, the Nasdaq fell 0.96% and the 10-year Treasury yield rose 15 bps to 5.21%. Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth (WSJ). Oil\u2019s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high (WSJ).",
+      "text": "In the 2026-12-31 session, the S&P 500 fell 0.90%, the Nasdaq fell 0.96% and the 10-year Treasury yield rose 15 bps to 5.21%. Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth (WSJ). Crude prices spiked on offshore platforms like Hyperliquid, even though U.S (MarketWatch).",
       "sources": [
         {
           "title": "Turbulence in the AI Trade Has Barely Dented Wall Street\u2019s Optimistic Outlook",
@@ -1021,15 +1021,15 @@
           "source": "WSJ"
         },
         {
-          "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
-          "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
-          "source": "WSJ"
+          "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+          "source": "MarketWatch"
         }
       ],
       "mode": "extractive",
       "as_of": "2026-12-31",
-      "generated_at": "2027-01-01T18:57:49.230047+00:00",
-      "fetched_at": "2027-01-01T18:57:49.230343+00:00"
+      "generated_at": "2027-01-02T01:51:32.919303+00:00",
+      "fetched_at": "2027-01-02T01:51:32.919523+00:00"
     }
   }
 }

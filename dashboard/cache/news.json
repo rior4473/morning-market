@@ -77,17 +77,6 @@
     "priority": 2
   },
   {
-    "title": "President Trump moved to increase U.S. tariffs on Canadian automobiles to 35%\u2014a step back from previous tariff threats that nevertheless risks major disruption to the highly integrated North American \u2026",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-31T23:16:00+00:00",
-    "published_ts": 1798758960.0,
-    "summary": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
-    "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed",
-    "category": "Geopolitics",
-    "priority": 2
-  },
-  {
     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
     "source": "CNBC",
     "feed": "CNBC \u2014 Finance",
@@ -275,6 +264,50 @@
     "priority": 2
   },
   {
+    "title": "Manufacturing PMI and Fed\u2019s Barr among economic events due Monday",
+    "source": "Investing.com",
+    "feed": "Investing.com \u2014 Economy",
+    "published": "2027-01-02T01:51:32.916541+00:00",
+    "published_ts": 1798854692.916541,
+    "summary": "",
+    "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+    "category": "Economy",
+    "priority": 1
+  },
+  {
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "source": "CNBC",
+    "feed": "CNBC \u2014 Top News",
+    "published": "2027-01-02T01:47:44+00:00",
+    "published_ts": 1798854464.0,
+    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
+    "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "source": "MarketWatch",
+    "feed": "MarketWatch \u2014 Top",
+    "published": "2027-01-02T01:16:00+00:00",
+    "published_ts": 1798852560.0,
+    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year\u2019s Day holiday.",
+    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "category": "Commodities",
+    "priority": 1
+  },
+  {
+    "title": "The Canadian government and North American automakers expressed hope that the U.S. and Canada could agree to avert higher tariffs on vehicles after President Trump moved to increase the levies",
+    "source": "WSJ",
+    "feed": "WSJ \u2014 Economy",
+    "published": "2027-01-01T23:59:00+00:00",
+    "published_ts": 1798847940.0,
+    "summary": "The Canadian trade minister said he would continue negotiations with U.S. officials a day after President Trump moved to increase tariffs on vehicles later in January.",
+    "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed",
+    "category": "Geopolitics",
+    "priority": 1
+  },
+  {
     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
     "source": "NYT",
     "feed": "NYT \u2014 Business",
@@ -404,39 +437,6 @@
     "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
     "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
     "category": "Markets",
-    "priority": 1
-  },
-  {
-    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-    "source": "Federal Reserve",
-    "feed": "Federal Reserve",
-    "published": "2026-12-30T19:00:00+00:00",
-    "published_ts": 1798657200.0,
-    "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-    "category": "Fed",
-    "priority": 1
-  },
-  {
-    "title": "U.S. Home Price Growth Moderated Slightly in October",
-    "source": "WSJ",
-    "feed": "WSJ \u2014 Economy",
-    "published": "2026-12-29T14:23:00+00:00",
-    "published_ts": 1798554180.0,
-    "summary": "The S&amp;P Cotality Case-Shiller National Home Price Index rose 1.9% in the 12 months through October, slower than the 2.1% gain in September.",
-    "link": "https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135?mod=rss_socialeconomyfeed",
-    "category": "Economy",
-    "priority": 1
-  },
-  {
-    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-    "source": "CNBC",
-    "feed": "CNBC \u2014 Finance",
-    "published": "2026-12-28T17:31:11+00:00",
-    "published_ts": 1798479071.0,
-    "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-    "category": "Commodities",
     "priority": 1
   }
 ]
